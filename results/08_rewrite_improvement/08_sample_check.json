@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-11-30T11:28:46",
+  "random_seed": 42,
+  "development_plan": {
+    "Non-compliant": 16,
+    "Needs Review": 14,
+    "Compliant": 10
+  },
+  "confirmation_plan": {
+    "Non-compliant": 25,
+    "Needs Review": 20,
+    "Compliant": 15
+  },
+  "pool": "validation posts not used in Notebooks 04-06 and flagged by 03b (threshold 0.30, unchanged)",
+  "unused_validation_posts": 1521,
+  "flagged_unused_posts": 926,
+  "checks": {
+    "selected_posts": 100,
+    "unique_ids": true,
+    "all_in_official_validation_split": true,
+    "overlap_with_test_split": 0,
+    "overlap_with_train_split": 0,
+    "overlap_with_earlier_experiments": {
+      "04_subset_post_ids.csv": 0,
+      "04_dev_predictions.csv": 0,
+      "04_eval_predictions.csv": 0,
+      "05_dev_sample_ids.csv": 0,
+      "05b_dev_outputs_v2.csv": 0,
+      "05c_dev_sample_ids.csv": 0,
+      "05c_dev_outputs_v2.csv": 0,
+      "05c_dev_outputs_v3.csv": 0,
+      "05d_decision_rule_predictions.csv": 0,
+      "06_prototype_dev_run.csv": 0,
+      "04_frozen_prompt.json": 0
+    },
+    "overlap_development_confirmation": 0
+  },
+  "highlight_rule": "word marked by at least 50% of rationale annotators",
+  "dataset_json_entries_decoded": 100,
+  "bundle": {
+    "path": "colab_upload_08\\08_bundle.zip",
+    "sha256": "72225C158F8568571D1B8BFB8BDA7444CB0300E174E0D1FE53E0AEF88B41788C",
+    "files": {
+      "posts_100.csv": "33D694E0D32A19D36685D91130443EFF24D86A3822937C947AF78CE08DE581AE",
+      "08_sample_ids.csv": "6DB23BAF07B732388FD644B9DF3E32D4EE479EB63C9EF981AF43E60562EFF9ED",
+      "tfidf_word_char_lr_improved.joblib": "33418B7A8E358BE81B5FDEFCFCFEBAAAA93CA2359B6CA95EAB62063CA2CF29D6",
+      "07_integrated_prompt_corrected.json": "239C70B62AFA33E0C6C04AC33AC59BEF0F6821494A787198EC754A9D9D0A9FB4",
+      "04_prompts.json": "A7C35A7F5A52A3194007A1D5DB3C9AF076A00A5818C4712C74C6E39E715D2096",
+      "04_frozen_prompt.json": "5B493EDAAD76331BB31D2B2CCC9F4979468CE7BDED9E0256B0D7B72B884B0DEC"
+    }
+  },
+  "validation_note": "Notebook 03b used the whole validation split for model and threshold selection."
+}

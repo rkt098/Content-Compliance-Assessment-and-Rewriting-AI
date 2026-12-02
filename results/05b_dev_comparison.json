@@ -1,0 +1,184 @@
+{
+  "notebook": "05b_evidence_scoring_and_prompt_v2_qwen.ipynb",
+  "created_at": "2026-11-30T00:29:47",
+  "environment": {
+    "python": "3.10.6",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9",
+    "ollama": "0.40.19",
+    "model": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "os": "Windows-10-10.0.19045-SP0"
+  },
+  "stage2_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 400
+  },
+  "prompt_sha256": {
+    "v1": "0F17583DBC3A47D82CA3BBCAD37BFF9ADFD4487675F7426198FF71BC16CA106F",
+    "v2": "2766FB4C4C30C18DFA66F045334627961436FBDCA77104C36F9630E8EAA63731"
+  },
+  "v2_frozen": false,
+  "data": {
+    "development_posts": 20,
+    "dataset_json_posts_decoded": 20,
+    "test_csv_used": false,
+    "human_rationale_rule": "word highlighted by at least 50% of rationale annotators"
+  },
+  "evidence_scores": [
+    {
+      "version": "v1",
+      "posts scored": 20,
+      "mean precision": 0.6913095238095238,
+      "mean recall": 0.7525412087912088,
+      "mean F1": 0.5934167526659786,
+      "pooled precision": 0.6,
+      "pooled recall": 0.5586206896551724,
+      "median evidence words": 5.0
+    },
+    {
+      "version": "v2",
+      "posts scored": 20,
+      "mean precision": 0.8219642857142857,
+      "mean recall": 0.6033445720945722,
+      "mean F1": 0.5928372663208992,
+      "pooled precision": 0.7301587301587301,
+      "pooled recall": 0.31724137931034485,
+      "median evidence words": 2.0
+    },
+    {
+      "version": "all words (reference)",
+      "posts scored": 20,
+      "mean precision": 0.31442815537438334,
+      "mean recall": 1.0,
+      "mean F1": 0.42609231990563623,
+      "pooled precision": 0.3258426966292135,
+      "pooled recall": 1.0,
+      "median evidence words": 18.0
+    }
+  ],
+  "posts_without_human_evidence": 0,
+  "rewrite_summary": {
+    "v1": {
+      "posts": 20,
+      "valid_answers": 20,
+      "median_evidence_words": 4.5,
+      "posts_with_evidence_not_in_post": 0,
+      "median_explanation_words": 9.0,
+      "explanations_repeating_post_words": 5,
+      "unchanged_rewrites": 0,
+      "mean_evidence_removed_share": 0.7001110147162779,
+      "mean_content_kept_share": 0.4524532004830918,
+      "mean_word_similarity": 0.47743445149741104,
+      "rewrites_with_similarity_below_0.2": 4,
+      "median_length_ratio": 0.8915384615384616,
+      "rewrite_compliant_qwen": 10,
+      "rewrite_compliant_nb03b": 13,
+      "rewrite_noncompliant_qwen": 6,
+      "rewrite_noncompliant_nb03b": 0,
+      "median_seconds_stage2": 5.896
+    },
+    "v2": {
+      "posts": 20,
+      "valid_answers": 20,
+      "median_evidence_words": 2.0,
+      "posts_with_evidence_not_in_post": 2,
+      "median_explanation_words": 9.0,
+      "explanations_repeating_post_words": 1,
+      "unchanged_rewrites": 0,
+      "mean_evidence_removed_share": 0.88125,
+      "mean_content_kept_share": 0.849968944099379,
+      "mean_word_similarity": 0.7969859034939126,
+      "rewrites_with_similarity_below_0.2": 0,
+      "median_length_ratio": 0.875,
+      "rewrite_compliant_qwen": 7,
+      "rewrite_compliant_nb03b": 11,
+      "rewrite_noncompliant_qwen": 9,
+      "rewrite_noncompliant_nb03b": 1,
+      "median_seconds_stage2": 6.102
+    }
+  },
+  "paired": {
+    "posts_where_v2_keeps_more_content": 12,
+    "posts_where_v2_keeps_less_content": 2,
+    "posts_where_v2_more_similar": 18,
+    "posts_where_v2_less_similar": 2,
+    "posts_where_v2_evidence_f1_higher": 5,
+    "posts_where_v2_evidence_f1_lower": 8
+  },
+  "recheck": {
+    "v1_qwen": {
+      "Compliant": {
+        "Compliant": 0,
+        "Needs Review": 3,
+        "Non-compliant": 7
+      },
+      "Needs Review": {
+        "Compliant": 0,
+        "Needs Review": 3,
+        "Non-compliant": 1
+      },
+      "Non-compliant": {
+        "Compliant": 0,
+        "Needs Review": 1,
+        "Non-compliant": 5
+      }
+    },
+    "v1_nb03b": {
+      "Compliant": {
+        "Compliant": 4,
+        "Needs Review": 5,
+        "Non-compliant": 4
+      },
+      "Needs Review": {
+        "Compliant": 1,
+        "Needs Review": 5,
+        "Non-compliant": 1
+      },
+      "Non-compliant": {
+        "Compliant": 0,
+        "Needs Review": 0,
+        "Non-compliant": 0
+      }
+    },
+    "v2_qwen": {
+      "Compliant": {
+        "Compliant": 0,
+        "Needs Review": 5,
+        "Non-compliant": 2
+      },
+      "Needs Review": {
+        "Compliant": 0,
+        "Needs Review": 2,
+        "Non-compliant": 2
+      },
+      "Non-compliant": {
+        "Compliant": 0,
+        "Needs Review": 0,
+        "Non-compliant": 9
+      }
+    },
+    "v2_nb03b": {
+      "Compliant": {
+        "Compliant": 4,
+        "Needs Review": 7,
+        "Non-compliant": 0
+      },
+      "Needs Review": {
+        "Compliant": 1,
+        "Needs Review": 3,
+        "Non-compliant": 4
+      },
+      "Non-compliant": {
+        "Compliant": 0,
+        "Needs Review": 0,
+        "Non-compliant": 1
+      }
+    }
+  },
+  "not_saved": "Post text, highlighted words, evidence words and rewrites are not saved."
+}

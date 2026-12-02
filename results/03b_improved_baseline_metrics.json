@@ -1,0 +1,988 @@
+{
+  "notebook": "03b_improved_baseline_word_char_tfidf.ipynb",
+  "created_at": "2026-11-28T17:15:43",
+  "model_type": "Classical machine-learning baseline (NOT a Generative AI model)",
+  "objective": "Reduce false negatives for the Non-compliant class",
+  "class_names": [
+    "Compliant",
+    "Needs Review",
+    "Non-compliant"
+  ],
+  "label_mapping_note": "Research mapping defined by this project (normal -> Compliant, offensive -> Needs Review, hatespeech -> Non-compliant); not a HateXplain or platform-policy definition.",
+  "random_seed": 42,
+  "package_versions": {
+    "python": "3.10.6",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.9"
+  },
+  "input_sha256": {
+    "data\\processed\\train.csv": "6B5E81D53B5B9AC81838FA6C370BC3CB48D90EDF4B14CF8C1A9429F9B54E8E21",
+    "data\\processed\\val.csv": "1DCDB39768B0D61BBA68C209D2347C1DDEDD9C57C8CD8123CB2FDC6D5A291716",
+    "data\\processed\\test.csv": "AE5BE4F92901DF8350257C46FB5F62ED97523EA4BC375A81C8313CD02C5A64F4",
+    "models\\tfidf_logistic_regression_baseline.joblib": "658746A2F684A63C1C8784F24061C1E68C61FBD5492B2BA0F3BB96E370168E84",
+    "results\\03_baseline_metrics.json": "DC96DE4F2D4AA3122675CF889F1B6F1FD1D825D15C48F2DFCBFA95FFB75DDF69"
+  },
+  "frozen_config": {
+    "frozen_at": "2026-11-28T17:15:13",
+    "features": {
+      "word_tfidf": {
+        "lowercase": true,
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 50000,
+        "min_df": 2,
+        "sublinear_tf": true
+      },
+      "char_tfidf": {
+        "lowercase": true,
+        "analyzer": "char_wb",
+        "ngram_range": [
+          2,
+          5
+        ],
+        "max_features": 100000,
+        "min_df": 2,
+        "sublinear_tf": true
+      }
+    },
+    "logistic_regression": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 3000,
+      "solver": "lbfgs",
+      "random_state": 42
+    },
+    "trained_on": "train split only",
+    "nc_threshold": 0.3,
+    "decision_rule": "Predict Non-compliant if P(Non-compliant) >= nc_threshold; otherwise predict the more probable of Compliant and Needs Review.",
+    "selection": {
+      "recall_target": 0.8,
+      "max_macro_f1_drop": 0.02,
+      "threshold_grid": [
+        0.2,
+        0.6,
+        0.01
+      ],
+      "tie_break": "highest validation macro F1, then higher NC recall",
+      "feasible_thresholds": [
+        0.3
+      ],
+      "chosen_on": "validation split"
+    }
+  },
+  "feature_counts": {
+    "word": 43685,
+    "char": 56064,
+    "total": 99749
+  },
+  "train_seconds": 10.4,
+  "validation": {
+    "results": {
+      "NB03 baseline (word)": {
+        "accuracy": 0.642373763664758,
+        "macro_precision": 0.6347643696127937,
+        "macro_recall": 0.6339315902658303,
+        "macro_f1": 0.6343027858887909,
+        "weighted_f1": 0.6419158180131705,
+        "per_class": {
+          "Compliant": {
+            "precision": 0.6758793969849246,
+            "recall": 0.6897435897435897,
+            "f1": 0.682741116751269,
+            "support": 780
+          },
+          "Needs Review": {
+            "precision": 0.515828677839851,
+            "recall": 0.5054744525547445,
+            "f1": 0.5105990783410138,
+            "support": 548
+          },
+          "Non-compliant": {
+            "precision": 0.7125850340136054,
+            "recall": 0.7065767284991569,
+            "f1": 0.7095681625740897,
+            "support": 593
+          }
+        },
+        "nc_false_negatives": 174,
+        "nc_missed_as_compliant": 88,
+        "nc_missed_as_needs_review": 86,
+        "nc_false_positives": 169,
+        "compliant_flagged_as_nc": 68,
+        "confusion_matrix": [
+          [
+            538,
+            174,
+            68
+          ],
+          [
+            170,
+            277,
+            101
+          ],
+          [
+            88,
+            86,
+            419
+          ]
+        ]
+      },
+      "03b word+char (unadjusted)": {
+        "accuracy": 0.6569495054659031,
+        "macro_precision": 0.6489479225105796,
+        "macro_recall": 0.6486849825416559,
+        "macro_f1": 0.6487188217377523,
+        "weighted_f1": 0.6559705822191783,
+        "per_class": {
+          "Compliant": {
+            "precision": 0.6842105263157895,
+            "recall": 0.7,
+            "f1": 0.6920152091254753,
+            "support": 780
+          },
+          "Needs Review": {
+            "precision": 0.5294117647058824,
+            "recall": 0.5091240875912408,
+            "f1": 0.5190697674418605,
+            "support": 548
+          },
+          "Non-compliant": {
+            "precision": 0.7332214765100671,
+            "recall": 0.7369308600337268,
+            "f1": 0.735071488645921,
+            "support": 593
+          }
+        },
+        "nc_false_negatives": 156,
+        "nc_missed_as_compliant": 79,
+        "nc_missed_as_needs_review": 77,
+        "nc_false_positives": 159,
+        "compliant_flagged_as_nc": 63,
+        "confusion_matrix": [
+          [
+            546,
+            171,
+            63
+          ],
+          [
+            173,
+            279,
+            96
+          ],
+          [
+            79,
+            77,
+            437
+          ]
+        ]
+      },
+      "03b word+char, t = 0.30": {
+        "accuracy": 0.6480999479437792,
+        "macro_precision": 0.6328056055072239,
+        "macro_recall": 0.6400204014709007,
+        "macro_f1": 0.6317363797404157,
+        "weighted_f1": 0.6409579288742568,
+        "per_class": {
+          "Compliant": {
+            "precision": 0.7065948855989233,
+            "recall": 0.6730769230769231,
+            "f1": 0.6894287590282338,
+            "support": 780
+          },
+          "Needs Review": {
+            "precision": 0.5337837837837838,
+            "recall": 0.4324817518248175,
+            "f1": 0.4778225806451613,
+            "support": 548
+          },
+          "Non-compliant": {
+            "precision": 0.6580381471389646,
+            "recall": 0.8145025295109612,
+            "f1": 0.7279577995478523,
+            "support": 593
+          }
+        },
+        "nc_false_negatives": 110,
+        "nc_missed_as_compliant": 60,
+        "nc_missed_as_needs_review": 50,
+        "nc_false_positives": 251,
+        "compliant_flagged_as_nc": 98,
+        "confusion_matrix": [
+          [
+            525,
+            157,
+            98
+          ],
+          [
+            158,
+            237,
+            153
+          ],
+          [
+            60,
+            50,
+            483
+          ]
+        ]
+      }
+    },
+    "threshold_tradeoff": [
+      {
+        "threshold": 0.2,
+        "NC recall": 0.897133220910624,
+        "NC precision": 0.5745140388768899,
+        "NC missed (FN)": 61,
+        "missed as Compliant": 37,
+        "wrongly flagged NC (FP)": 394,
+        "macro F1": 0.597099920020805,
+        "macro F1 drop": 0.051618901716947274,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.21,
+        "NC recall": 0.8870151770657673,
+        "NC precision": 0.581858407079646,
+        "NC missed (FN)": 67,
+        "missed as Compliant": 40,
+        "wrongly flagged NC (FP)": 378,
+        "macro F1": 0.5998984211654088,
+        "macro F1 drop": 0.04882040057234349,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.22,
+        "NC recall": 0.8802698145025295,
+        "NC precision": 0.5878378378378378,
+        "NC missed (FN)": 71,
+        "missed as Compliant": 41,
+        "wrongly flagged NC (FP)": 366,
+        "macro F1": 0.6030994704330267,
+        "macro F1 drop": 0.04561935130472561,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.23,
+        "NC recall": 0.866779089376054,
+        "NC precision": 0.5949074074074074,
+        "NC missed (FN)": 79,
+        "missed as Compliant": 45,
+        "wrongly flagged NC (FP)": 350,
+        "macro F1": 0.6056759536598414,
+        "macro F1 drop": 0.04304286807791091,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.24,
+        "NC recall": 0.8600337268128162,
+        "NC precision": 0.6078665077473182,
+        "NC missed (FN)": 83,
+        "missed as Compliant": 46,
+        "wrongly flagged NC (FP)": 329,
+        "macro F1": 0.6152299764477048,
+        "macro F1 drop": 0.033488845290047475,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.25,
+        "NC recall": 0.8499156829679595,
+        "NC precision": 0.6176470588235294,
+        "NC missed (FN)": 89,
+        "missed as Compliant": 50,
+        "wrongly flagged NC (FP)": 312,
+        "macro F1": 0.6181596550025336,
+        "macro F1 drop": 0.030559166735218746,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.26,
+        "NC recall": 0.8482293423271501,
+        "NC precision": 0.6295369211514393,
+        "NC missed (FN)": 90,
+        "missed as Compliant": 50,
+        "wrongly flagged NC (FP)": 296,
+        "macro F1": 0.6250751907036668,
+        "macro F1 drop": 0.02364363103408551,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.27,
+        "NC recall": 0.8381112984822934,
+        "NC precision": 0.637997432605905,
+        "NC missed (FN)": 96,
+        "missed as Compliant": 55,
+        "wrongly flagged NC (FP)": 282,
+        "macro F1": 0.6264263828719789,
+        "macro F1 drop": 0.022292438865773367,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.28,
+        "NC recall": 0.8313659359190556,
+        "NC precision": 0.6427640156453716,
+        "NC missed (FN)": 100,
+        "missed as Compliant": 57,
+        "wrongly flagged NC (FP)": 274,
+        "macro F1": 0.6276518844510773,
+        "macro F1 drop": 0.02106693728667497,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.29,
+        "NC recall": 0.8229342327150084,
+        "NC precision": 0.6498002663115846,
+        "NC missed (FN)": 105,
+        "missed as Compliant": 59,
+        "wrongly flagged NC (FP)": 263,
+        "macro F1": 0.6277878020326376,
+        "macro F1 drop": 0.020931019705114684,
+        "meets recall": true,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.3,
+        "NC recall": 0.8145025295109612,
+        "NC precision": 0.6580381471389646,
+        "NC missed (FN)": 110,
+        "missed as Compliant": 60,
+        "wrongly flagged NC (FP)": 251,
+        "macro F1": 0.6317363797404157,
+        "macro F1 drop": 0.01698244199733656,
+        "meets recall": true,
+        "meets F1 limit": true,
+        "meets both": true
+      },
+      {
+        "threshold": 0.31,
+        "NC recall": 0.7976391231028668,
+        "NC precision": 0.6633941093969145,
+        "NC missed (FN)": 120,
+        "missed as Compliant": 65,
+        "wrongly flagged NC (FP)": 240,
+        "macro F1": 0.6307966921959972,
+        "macro F1 drop": 0.017922129541755094,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.32,
+        "NC recall": 0.7942664418212478,
+        "NC precision": 0.6718972895863052,
+        "NC missed (FN)": 122,
+        "missed as Compliant": 66,
+        "wrongly flagged NC (FP)": 230,
+        "macro F1": 0.6325814634160848,
+        "macro F1 drop": 0.016137358321667516,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.33,
+        "NC recall": 0.790893760539629,
+        "NC precision": 0.6826783114992722,
+        "NC missed (FN)": 124,
+        "missed as Compliant": 67,
+        "wrongly flagged NC (FP)": 218,
+        "macro F1": 0.6376926940633821,
+        "macro F1 drop": 0.011026127674370167,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.34,
+        "NC recall": 0.7858347386172007,
+        "NC precision": 0.6924219910846954,
+        "NC missed (FN)": 127,
+        "missed as Compliant": 68,
+        "wrongly flagged NC (FP)": 207,
+        "macro F1": 0.6397024731764717,
+        "macro F1 drop": 0.00901634856128064,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.35,
+        "NC recall": 0.7740303541315345,
+        "NC precision": 0.7007633587786259,
+        "NC missed (FN)": 134,
+        "missed as Compliant": 73,
+        "wrongly flagged NC (FP)": 196,
+        "macro F1": 0.639551638592249,
+        "macro F1 drop": 0.009167183145503355,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.36,
+        "NC recall": 0.7622259696458684,
+        "NC precision": 0.70625,
+        "NC missed (FN)": 141,
+        "missed as Compliant": 76,
+        "wrongly flagged NC (FP)": 188,
+        "macro F1": 0.6409139467810469,
+        "macro F1 drop": 0.007804874956705454,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.37,
+        "NC recall": 0.7588532883642496,
+        "NC precision": 0.7177033492822966,
+        "NC missed (FN)": 143,
+        "missed as Compliant": 77,
+        "wrongly flagged NC (FP)": 177,
+        "macro F1": 0.6433901605870084,
+        "macro F1 drop": 0.00532866115074393,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.38,
+        "NC recall": 0.7521079258010118,
+        "NC precision": 0.7228525121555915,
+        "NC missed (FN)": 147,
+        "missed as Compliant": 79,
+        "wrongly flagged NC (FP)": 171,
+        "macro F1": 0.6436219272449896,
+        "macro F1 drop": 0.005096894492762738,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.39,
+        "NC recall": 0.7453625632377741,
+        "NC precision": 0.7317880794701986,
+        "NC missed (FN)": 151,
+        "missed as Compliant": 81,
+        "wrongly flagged NC (FP)": 162,
+        "macro F1": 0.6472977867082237,
+        "macro F1 drop": 0.0014210350295286167,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.4,
+        "NC recall": 0.7419898819561551,
+        "NC precision": 0.7394957983193278,
+        "NC missed (FN)": 153,
+        "missed as Compliant": 82,
+        "wrongly flagged NC (FP)": 155,
+        "macro F1": 0.6493746587232282,
+        "macro F1 drop": -0.0006558369854758883,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.41,
+        "NC recall": 0.7403035413153457,
+        "NC precision": 0.747870528109029,
+        "NC missed (FN)": 154,
+        "missed as Compliant": 82,
+        "wrongly flagged NC (FP)": 148,
+        "macro F1": 0.6517803862431345,
+        "macro F1 drop": -0.003061564505382197,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.42,
+        "NC recall": 0.730185497470489,
+        "NC precision": 0.7543554006968641,
+        "NC missed (FN)": 160,
+        "missed as Compliant": 84,
+        "wrongly flagged NC (FP)": 141,
+        "macro F1": 0.6525874529413512,
+        "macro F1 drop": -0.0038686312035989268,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.43,
+        "NC recall": 0.715008431703204,
+        "NC precision": 0.762589928057554,
+        "NC missed (FN)": 169,
+        "missed as Compliant": 87,
+        "wrongly flagged NC (FP)": 132,
+        "macro F1": 0.6515560552799639,
+        "macro F1 drop": -0.002837233542211548,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.44,
+        "NC recall": 0.7099494097807757,
+        "NC precision": 0.7710622710622711,
+        "NC missed (FN)": 172,
+        "missed as Compliant": 89,
+        "wrongly flagged NC (FP)": 125,
+        "macro F1": 0.6543012539785161,
+        "macro F1 drop": -0.005582432240763824,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.45,
+        "NC recall": 0.6930860033726813,
+        "NC precision": 0.7696629213483146,
+        "NC missed (FN)": 182,
+        "missed as Compliant": 91,
+        "wrongly flagged NC (FP)": 123,
+        "macro F1": 0.6491565859604306,
+        "macro F1 drop": -0.00043776422267827186,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.46,
+        "NC recall": 0.6930860033726813,
+        "NC precision": 0.7798861480075902,
+        "NC missed (FN)": 182,
+        "missed as Compliant": 91,
+        "wrongly flagged NC (FP)": 116,
+        "macro F1": 0.6530874768487721,
+        "macro F1 drop": -0.0043686551110198035,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.47,
+        "NC recall": 0.6795952782462057,
+        "NC precision": 0.7840466926070039,
+        "NC missed (FN)": 190,
+        "missed as Compliant": 94,
+        "wrongly flagged NC (FP)": 111,
+        "macro F1": 0.6501555706301604,
+        "macro F1 drop": -0.0014367488924080796,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.48,
+        "NC recall": 0.6711635750421585,
+        "NC precision": 0.7850098619329389,
+        "NC missed (FN)": 195,
+        "missed as Compliant": 97,
+        "wrongly flagged NC (FP)": 109,
+        "macro F1": 0.6480522738421696,
+        "macro F1 drop": 0.0006665478955827364,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.49,
+        "NC recall": 0.6694772344013491,
+        "NC precision": 0.794,
+        "NC missed (FN)": 196,
+        "missed as Compliant": 97,
+        "wrongly flagged NC (FP)": 103,
+        "macro F1": 0.6496881950498853,
+        "macro F1 drop": -0.0009693733121329817,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.5,
+        "NC recall": 0.654300168634064,
+        "NC precision": 0.7918367346938775,
+        "NC missed (FN)": 205,
+        "missed as Compliant": 101,
+        "wrongly flagged NC (FP)": 102,
+        "macro F1": 0.6454703820876356,
+        "macro F1 drop": 0.0032484396501166746,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.51,
+        "NC recall": 0.6475548060708263,
+        "NC precision": 0.7933884297520661,
+        "NC missed (FN)": 209,
+        "missed as Compliant": 103,
+        "wrongly flagged NC (FP)": 100,
+        "macro F1": 0.6438572144915509,
+        "macro F1 drop": 0.004861607246201438,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.52,
+        "NC recall": 0.6323777403035413,
+        "NC precision": 0.7928118393234672,
+        "NC missed (FN)": 218,
+        "missed as Compliant": 107,
+        "wrongly flagged NC (FP)": 98,
+        "macro F1": 0.6396245958670743,
+        "macro F1 drop": 0.009094225870677985,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.53,
+        "NC recall": 0.6239460370994941,
+        "NC precision": 0.8026030368763557,
+        "NC missed (FN)": 223,
+        "missed as Compliant": 111,
+        "wrongly flagged NC (FP)": 91,
+        "macro F1": 0.6397037365472839,
+        "macro F1 drop": 0.009015085190468453,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.54,
+        "NC recall": 0.6138279932546374,
+        "NC precision": 0.801762114537445,
+        "NC missed (FN)": 229,
+        "missed as Compliant": 113,
+        "wrongly flagged NC (FP)": 90,
+        "macro F1": 0.6369819017183099,
+        "macro F1 drop": 0.011736920019442376,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.55,
+        "NC recall": 0.6037099494097807,
+        "NC precision": 0.8063063063063063,
+        "NC missed (FN)": 235,
+        "missed as Compliant": 118,
+        "wrongly flagged NC (FP)": 86,
+        "macro F1": 0.6356497662377623,
+        "macro F1 drop": 0.013069055499990045,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.56,
+        "NC recall": 0.5851602023608768,
+        "NC precision": 0.8107476635514018,
+        "NC missed (FN)": 246,
+        "missed as Compliant": 122,
+        "wrongly flagged NC (FP)": 81,
+        "macro F1": 0.6314423827157939,
+        "macro F1 drop": 0.017276439021958412,
+        "meets recall": false,
+        "meets F1 limit": true,
+        "meets both": false
+      },
+      {
+        "threshold": 0.57,
+        "NC recall": 0.5733558178752108,
+        "NC precision": 0.8133971291866029,
+        "NC missed (FN)": 253,
+        "missed as Compliant": 124,
+        "wrongly flagged NC (FP)": 78,
+        "macro F1": 0.6284265632795645,
+        "macro F1 drop": 0.02029225845818783,
+        "meets recall": false,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.58,
+        "NC recall": 0.5598650927487352,
+        "NC precision": 0.8177339901477833,
+        "NC missed (FN)": 261,
+        "missed as Compliant": 125,
+        "wrongly flagged NC (FP)": 74,
+        "macro F1": 0.6257044962118118,
+        "macro F1 drop": 0.023014325525940516,
+        "meets recall": false,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.59,
+        "NC recall": 0.5497470489038786,
+        "NC precision": 0.815,
+        "NC missed (FN)": 267,
+        "missed as Compliant": 126,
+        "wrongly flagged NC (FP)": 74,
+        "macro F1": 0.6221311568365949,
+        "macro F1 drop": 0.026587664901157382,
+        "meets recall": false,
+        "meets F1 limit": false,
+        "meets both": false
+      },
+      {
+        "threshold": 0.6,
+        "NC recall": 0.5463743676222597,
+        "NC precision": 0.8286445012787724,
+        "NC missed (FN)": 269,
+        "missed as Compliant": 126,
+        "wrongly flagged NC (FP)": 67,
+        "macro F1": 0.6236960163014298,
+        "macro F1 drop": 0.025022805436322515,
+        "meets recall": false,
+        "meets F1 limit": false,
+        "meets both": false
+      }
+    ]
+  },
+  "test": {
+    "evaluated_once": true,
+    "n_test_posts": 1920,
+    "results": {
+      "NB03 baseline (word)": {
+        "accuracy": 0.6645833333333333,
+        "macro_precision": 0.6533605283605284,
+        "macro_recall": 0.6544974542841305,
+        "macro_f1": 0.6537275272828317,
+        "weighted_f1": 0.662948813059231,
+        "per_class": {
+          "Compliant": {
+            "precision": 0.7083333333333334,
+            "recall": 0.7201540436456996,
+            "f1": 0.7141947803946531,
+            "support": 779
+          },
+          "Needs Review": {
+            "precision": 0.5299806576402321,
+            "recall": 0.5009140767824497,
+            "f1": 0.5150375939849624,
+            "support": 547
+          },
+          "Non-compliant": {
+            "precision": 0.7217675941080196,
+            "recall": 0.7424242424242424,
+            "f1": 0.7319502074688796,
+            "support": 594
+          }
+        },
+        "nc_false_negatives": 153,
+        "nc_missed_as_compliant": 58,
+        "nc_missed_as_needs_review": 95,
+        "nc_false_positives": 170,
+        "compliant_flagged_as_nc": 70,
+        "confusion_matrix": [
+          [
+            561,
+            148,
+            70
+          ],
+          [
+            173,
+            274,
+            100
+          ],
+          [
+            58,
+            95,
+            441
+          ]
+        ]
+      },
+      "03b word+char (unadjusted) [transparency only]": {
+        "accuracy": 0.6744791666666666,
+        "macro_precision": 0.6614591849768177,
+        "macro_recall": 0.6635490293995588,
+        "macro_f1": 0.6620726380275602,
+        "weighted_f1": 0.6720392463526659,
+        "per_class": {
+          "Compliant": {
+            "precision": 0.7222222222222222,
+            "recall": 0.7342747111681643,
+            "f1": 0.7281985996180776,
+            "support": 779
+          },
+          "Needs Review": {
+            "precision": 0.5366336633663367,
+            "recall": 0.4954296160877514,
+            "f1": 0.5152091254752852,
+            "support": 547
+          },
+          "Non-compliant": {
+            "precision": 0.7255216693418941,
+            "recall": 0.7609427609427609,
+            "f1": 0.7428101889893179,
+            "support": 594
+          }
+        },
+        "nc_false_negatives": 142,
+        "nc_missed_as_compliant": 53,
+        "nc_missed_as_needs_review": 89,
+        "nc_false_positives": 171,
+        "compliant_flagged_as_nc": 62,
+        "confusion_matrix": [
+          [
+            572,
+            145,
+            62
+          ],
+          [
+            167,
+            271,
+            109
+          ],
+          [
+            53,
+            89,
+            452
+          ]
+        ]
+      },
+      "03b word+char, t = 0.30": {
+        "accuracy": 0.6619791666666667,
+        "macro_precision": 0.6458368658361312,
+        "macro_recall": 0.6517987831974185,
+        "macro_f1": 0.6423614534754646,
+        "weighted_f1": 0.6537725529574303,
+        "per_class": {
+          "Compliant": {
+            "precision": 0.7394843962008141,
+            "recall": 0.699614890885751,
+            "f1": 0.7189973614775725,
+            "support": 779
+          },
+          "Needs Review": {
+            "precision": 0.5471698113207547,
+            "recall": 0.42413162705667273,
+            "f1": 0.47785787847579814,
+            "support": 547
+          },
+          "Non-compliant": {
+            "precision": 0.6508563899868248,
+            "recall": 0.8316498316498316,
+            "f1": 0.7302291204730229,
+            "support": 594
+          }
+        },
+        "nc_false_negatives": 100,
+        "nc_missed_as_compliant": 43,
+        "nc_missed_as_needs_review": 57,
+        "nc_false_positives": 265,
+        "compliant_flagged_as_nc": 99,
+        "confusion_matrix": [
+          [
+            545,
+            135,
+            99
+          ],
+          [
+            149,
+            232,
+            166
+          ],
+          [
+            43,
+            57,
+            494
+          ]
+        ]
+      }
+    },
+    "note_unadjusted": "Unadjusted 03b test result is reported for transparency only; not used for any decision.",
+    "paired_nc_comparison": {
+      "caught by both": 435,
+      "caught by 03b only": 59,
+      "caught by NB03 only": 6,
+      "missed by both": 94
+    },
+    "bootstrap_vs_nb03": {
+      "resamples": 2000,
+      "NC recall (03b − NB03)": {
+        "observed_difference": 0.08922558922558921,
+        "ci95_low": 0.06326566876803204,
+        "ci95_high": 0.11584511297253641,
+        "share_of_resamples_above_0": 1.0
+      },
+      "Macro F1 (03b − NB03)": {
+        "observed_difference": -0.011366073807367094,
+        "ci95_low": -0.027036124944324853,
+        "ci95_high": 0.004585601583257759,
+        "share_of_resamples_above_0": 0.0785
+      },
+      "Wrongly flagged NC, posts (03b − NB03)": {
+        "observed_difference": 95.0,
+        "ci95_low": 74.0,
+        "ci95_high": 117.0,
+        "share_of_resamples_above_0": 1.0
+      }
+    },
+    "error_types": {
+      "Needs Review -> Non-compliant": 166,
+      "Needs Review -> Compliant": 149,
+      "Compliant -> Needs Review": 135,
+      "Compliant -> Non-compliant": 99,
+      "Non-compliant -> Needs Review": 57,
+      "Non-compliant -> Compliant": 43
+    },
+    "wrongly_flagged_nc_by_actual_class": {
+      "NB03 baseline (word)": {
+        "Compliant": 70,
+        "Needs Review": 100,
+        "total wrongly flagged": 170
+      },
+      "03b word+char, t = 0.30": {
+        "Compliant": 99,
+        "Needs Review": 166,
+        "total wrongly flagged": 265
+      }
+    }
+  },
+  "files": {
+    "model": "models\\tfidf_word_char_lr_improved.joblib",
+    "errors": "results\\03b_error_analysis.csv",
+    "figures": [
+      "results\\figures\\03b_validation_threshold_tradeoff.png",
+      "results\\figures\\03b_test_confusion_matrix.png",
+      "results\\figures\\03b_test_comparison_with_nb03.png"
+    ]
+  },
+  "limitations": [
+    "Classical bag-of-words and character n-gram features; no understanding of context, sarcasm or intent.",
+    "The validation set had already been examined for this feature configuration in the baseline audit.",
+    "The threshold was chosen on one validation set of 1,921 posts; the window of thresholds meeting both rules may be narrow.",
+    "One split and one training run; uncertainty is estimated only with a bootstrap over the test set.",
+    "Labels are 2-of-3 or 3-of-3 crowd majorities, and the compliance categories are a research mapping."
+  ]
+}

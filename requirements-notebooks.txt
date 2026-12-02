@@ -1,0 +1,5 @@
+# Additional packages for running the notebooks (install after requirements.txt).
+# On Windows, keep the repository in a short folder path (for example C:\projects\repo): ipykernel installs files
+# with very long paths that can exceed the Windows 260-character path limit.
+matplotlib==3.10.9
+ipykernel==7.3.0

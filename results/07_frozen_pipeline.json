@@ -1,0 +1,38 @@
+{
+  "classifier": {
+    "path": "models\\tfidf_word_char_lr_improved.joblib",
+    "sha256": "33418B7A8E358BE81B5FDEFCFCFEBAAAA93CA2359B6CA95EAB62063CA2CF29D6",
+    "nc_threshold": 0.3
+  },
+  "stage2_prompt": {
+    "path": "results\\07_integrated_prompt_corrected.json",
+    "sha256": "3FB217626081B2DFC0DF1E28874A46E351FB9BBE15BDEA18EAFDA743EF3E4A56",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 400
+    }
+  },
+  "status_rule": [
+    "03b predicts Compliant -> No issue detected (no evidence or rewrite)",
+    "03b predicts Non-compliant -> Human review recommended",
+    "evidence, explanation or rewrite could not be produced -> Human review recommended",
+    "rewrite re-checked by 03b is not Compliant -> Human review recommended",
+    "evidence contains words not in the post -> Human review recommended",
+    "otherwise (03b predicts Needs Review) -> Rewrite suggested (creator review)"
+  ],
+  "rewrite_judges": {
+    "03b": "same classifier and threshold",
+    "qwen": {
+      "prompt_sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064",
+      "note": "estimate only; does not change the status"
+    }
+  },
+  "evidence_scoring": "word highlighted if marked by at least 50% of rationale annotators",
+  "human_review_selection": "Flagged test posts with a valid answer; 10 predicted Non-compliant and 10 predicted Needs Review, drawn with random_state=42",
+  "human_review_questions": "Research Proposal Section 6.16 (three questions)",
+  "test_split_history": "Used in Notebooks 03 and 03b for baseline test metrics; not untouched.",
+  "frozen_at": "2026-11-30T01:20:04"
+}

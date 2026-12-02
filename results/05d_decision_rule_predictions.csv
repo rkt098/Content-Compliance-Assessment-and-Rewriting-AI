@@ -1,0 +1,301 @@
+subset,post_id,true,rule,predicted
+A,1195483456354095104_twitter,Compliant,Frozen Qwen alone,Compliant
+A,1178755135830446081_twitter,Compliant,Frozen Qwen alone,Non-compliant
+A,17034621_gab,Needs Review,Frozen Qwen alone,Needs Review
+A,1089569255111176192_twitter,Non-compliant,Frozen Qwen alone,Non-compliant
+A,8715988_gab,Compliant,Frozen Qwen alone,Needs Review
+A,20557451_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1178752135816724481_twitter,Needs Review,Frozen Qwen alone,Needs Review
+A,27189166_gab,Non-compliant,Frozen Qwen alone,Needs Review
+A,27586727_gab,Compliant,Frozen Qwen alone,Needs Review
+A,5652188_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1084068435330387969_twitter,Non-compliant,Frozen Qwen alone,Non-compliant
+A,2755794_gab,Non-compliant,Frozen Qwen alone,Needs Review
+A,11648559_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,1259080047949946880_twitter,Compliant,Frozen Qwen alone,Non-compliant
+A,12636494_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1179098860792291329_twitter,Compliant,Frozen Qwen alone,Non-compliant
+A,1179085120764076033_twitter,Compliant,Frozen Qwen alone,Non-compliant
+A,1178025446560223232_twitter,Compliant,Frozen Qwen alone,Needs Review
+A,23620291_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1179101985670389760_twitter,Compliant,Frozen Qwen alone,Compliant
+A,14874848_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1179059849042239489_twitter,Compliant,Frozen Qwen alone,Needs Review
+A,6834135_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,13805216_gab,Non-compliant,Frozen Qwen alone,Needs Review
+A,9213338_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,1165438746663280640_twitter,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1178823426938724353_twitter,Compliant,Frozen Qwen alone,Non-compliant
+A,12653895_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,1182614622857089024_twitter,Compliant,Frozen Qwen alone,Needs Review
+A,2114381_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,12918273_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,1089682499406577664_twitter,Compliant,Frozen Qwen alone,Needs Review
+A,25194119_gab,Needs Review,Frozen Qwen alone,Needs Review
+A,16956046_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1246266960943472640_twitter,Compliant,Frozen Qwen alone,Compliant
+A,1228049932654759936_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+A,13907983_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,18743168_gab,Non-compliant,Frozen Qwen alone,Needs Review
+A,27033411_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,13034748_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,1178685260676108290_twitter,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1186055160096808965_twitter,Compliant,Frozen Qwen alone,Needs Review
+A,23121135_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,1124019956914577416_twitter,Compliant,Frozen Qwen alone,Non-compliant
+A,27463557_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1178649070388367361_twitter,Needs Review,Frozen Qwen alone,Needs Review
+A,1165563531384672257_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+A,14257831_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,27980196_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1178840783094304769_twitter,Compliant,Frozen Qwen alone,Needs Review
+A,11814773_gab,Needs Review,Frozen Qwen alone,Compliant
+A,1160643688306900992_twitter,Compliant,Frozen Qwen alone,Non-compliant
+A,7930207_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1184433608599232512_twitter,Needs Review,Frozen Qwen alone,Needs Review
+A,1106631953745244160_twitter,Compliant,Frozen Qwen alone,Needs Review
+A,8927382_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,7244045_gab,Compliant,Frozen Qwen alone,Needs Review
+A,11912871_gab,Needs Review,Frozen Qwen alone,Non-compliant
+A,22124962_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+A,1264476527552389123_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+A,1195483456354095104_twitter,Compliant,Notebook 03b alone,Compliant
+A,1178755135830446081_twitter,Compliant,Notebook 03b alone,Non-compliant
+A,17034621_gab,Needs Review,Notebook 03b alone,Needs Review
+A,1089569255111176192_twitter,Non-compliant,Notebook 03b alone,Non-compliant
+A,8715988_gab,Compliant,Notebook 03b alone,Non-compliant
+A,20557451_gab,Non-compliant,Notebook 03b alone,Needs Review
+A,1178752135816724481_twitter,Needs Review,Notebook 03b alone,Compliant
+A,27189166_gab,Non-compliant,Notebook 03b alone,Compliant
+A,27586727_gab,Compliant,Notebook 03b alone,Compliant
+A,5652188_gab,Non-compliant,Notebook 03b alone,Compliant
+A,1084068435330387969_twitter,Non-compliant,Notebook 03b alone,Non-compliant
+A,2755794_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,11648559_gab,Needs Review,Notebook 03b alone,Needs Review
+A,1259080047949946880_twitter,Compliant,Notebook 03b alone,Compliant
+A,12636494_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1179098860792291329_twitter,Compliant,Notebook 03b alone,Needs Review
+A,1179085120764076033_twitter,Compliant,Notebook 03b alone,Compliant
+A,1178025446560223232_twitter,Compliant,Notebook 03b alone,Compliant
+A,23620291_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1179101985670389760_twitter,Compliant,Notebook 03b alone,Compliant
+A,14874848_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1179059849042239489_twitter,Compliant,Notebook 03b alone,Compliant
+A,6834135_gab,Needs Review,Notebook 03b alone,Needs Review
+A,13805216_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,9213338_gab,Needs Review,Notebook 03b alone,Needs Review
+A,1165438746663280640_twitter,Non-compliant,Notebook 03b alone,Non-compliant
+A,1178823426938724353_twitter,Compliant,Notebook 03b alone,Compliant
+A,12653895_gab,Needs Review,Notebook 03b alone,Non-compliant
+A,1182614622857089024_twitter,Compliant,Notebook 03b alone,Compliant
+A,2114381_gab,Needs Review,Notebook 03b alone,Compliant
+A,12918273_gab,Needs Review,Notebook 03b alone,Needs Review
+A,1089682499406577664_twitter,Compliant,Notebook 03b alone,Compliant
+A,25194119_gab,Needs Review,Notebook 03b alone,Compliant
+A,16956046_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1246266960943472640_twitter,Compliant,Notebook 03b alone,Compliant
+A,1228049932654759936_twitter,Needs Review,Notebook 03b alone,Needs Review
+A,13907983_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,18743168_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,27033411_gab,Needs Review,Notebook 03b alone,Non-compliant
+A,13034748_gab,Needs Review,Notebook 03b alone,Non-compliant
+A,1178685260676108290_twitter,Non-compliant,Notebook 03b alone,Compliant
+A,1186055160096808965_twitter,Compliant,Notebook 03b alone,Compliant
+A,23121135_gab,Needs Review,Notebook 03b alone,Non-compliant
+A,1124019956914577416_twitter,Compliant,Notebook 03b alone,Compliant
+A,27463557_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1178649070388367361_twitter,Needs Review,Notebook 03b alone,Needs Review
+A,1165563531384672257_twitter,Needs Review,Notebook 03b alone,Non-compliant
+A,14257831_gab,Needs Review,Notebook 03b alone,Compliant
+A,27980196_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1178840783094304769_twitter,Compliant,Notebook 03b alone,Needs Review
+A,11814773_gab,Needs Review,Notebook 03b alone,Needs Review
+A,1160643688306900992_twitter,Compliant,Notebook 03b alone,Needs Review
+A,7930207_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1184433608599232512_twitter,Needs Review,Notebook 03b alone,Needs Review
+A,1106631953745244160_twitter,Compliant,Notebook 03b alone,Compliant
+A,8927382_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,7244045_gab,Compliant,Notebook 03b alone,Compliant
+A,11912871_gab,Needs Review,Notebook 03b alone,Non-compliant
+A,22124962_gab,Non-compliant,Notebook 03b alone,Non-compliant
+A,1264476527552389123_twitter,Needs Review,Notebook 03b alone,Non-compliant
+A,1195483456354095104_twitter,Compliant,Combined (conservative),Compliant
+A,1178755135830446081_twitter,Compliant,Combined (conservative),Non-compliant
+A,17034621_gab,Needs Review,Combined (conservative),Needs Review
+A,1089569255111176192_twitter,Non-compliant,Combined (conservative),Non-compliant
+A,8715988_gab,Compliant,Combined (conservative),Non-compliant
+A,20557451_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1178752135816724481_twitter,Needs Review,Combined (conservative),Needs Review
+A,27189166_gab,Non-compliant,Combined (conservative),Needs Review
+A,27586727_gab,Compliant,Combined (conservative),Needs Review
+A,5652188_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1084068435330387969_twitter,Non-compliant,Combined (conservative),Non-compliant
+A,2755794_gab,Non-compliant,Combined (conservative),Non-compliant
+A,11648559_gab,Needs Review,Combined (conservative),Non-compliant
+A,1259080047949946880_twitter,Compliant,Combined (conservative),Non-compliant
+A,12636494_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1179098860792291329_twitter,Compliant,Combined (conservative),Non-compliant
+A,1179085120764076033_twitter,Compliant,Combined (conservative),Non-compliant
+A,1178025446560223232_twitter,Compliant,Combined (conservative),Needs Review
+A,23620291_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1179101985670389760_twitter,Compliant,Combined (conservative),Compliant
+A,14874848_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1179059849042239489_twitter,Compliant,Combined (conservative),Needs Review
+A,6834135_gab,Needs Review,Combined (conservative),Non-compliant
+A,13805216_gab,Non-compliant,Combined (conservative),Non-compliant
+A,9213338_gab,Needs Review,Combined (conservative),Non-compliant
+A,1165438746663280640_twitter,Non-compliant,Combined (conservative),Non-compliant
+A,1178823426938724353_twitter,Compliant,Combined (conservative),Non-compliant
+A,12653895_gab,Needs Review,Combined (conservative),Non-compliant
+A,1182614622857089024_twitter,Compliant,Combined (conservative),Needs Review
+A,2114381_gab,Needs Review,Combined (conservative),Non-compliant
+A,12918273_gab,Needs Review,Combined (conservative),Non-compliant
+A,1089682499406577664_twitter,Compliant,Combined (conservative),Needs Review
+A,25194119_gab,Needs Review,Combined (conservative),Needs Review
+A,16956046_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1246266960943472640_twitter,Compliant,Combined (conservative),Compliant
+A,1228049932654759936_twitter,Needs Review,Combined (conservative),Non-compliant
+A,13907983_gab,Non-compliant,Combined (conservative),Non-compliant
+A,18743168_gab,Non-compliant,Combined (conservative),Non-compliant
+A,27033411_gab,Needs Review,Combined (conservative),Non-compliant
+A,13034748_gab,Needs Review,Combined (conservative),Non-compliant
+A,1178685260676108290_twitter,Non-compliant,Combined (conservative),Non-compliant
+A,1186055160096808965_twitter,Compliant,Combined (conservative),Needs Review
+A,23121135_gab,Needs Review,Combined (conservative),Non-compliant
+A,1124019956914577416_twitter,Compliant,Combined (conservative),Non-compliant
+A,27463557_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1178649070388367361_twitter,Needs Review,Combined (conservative),Needs Review
+A,1165563531384672257_twitter,Needs Review,Combined (conservative),Non-compliant
+A,14257831_gab,Needs Review,Combined (conservative),Non-compliant
+A,27980196_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1178840783094304769_twitter,Compliant,Combined (conservative),Needs Review
+A,11814773_gab,Needs Review,Combined (conservative),Needs Review
+A,1160643688306900992_twitter,Compliant,Combined (conservative),Non-compliant
+A,7930207_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1184433608599232512_twitter,Needs Review,Combined (conservative),Needs Review
+A,1106631953745244160_twitter,Compliant,Combined (conservative),Needs Review
+A,8927382_gab,Non-compliant,Combined (conservative),Non-compliant
+A,7244045_gab,Compliant,Combined (conservative),Needs Review
+A,11912871_gab,Needs Review,Combined (conservative),Non-compliant
+A,22124962_gab,Non-compliant,Combined (conservative),Non-compliant
+A,1264476527552389123_twitter,Needs Review,Combined (conservative),Non-compliant
+B,14199319_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+B,1220504753051856896_twitter,Compliant,Frozen Qwen alone,Needs Review
+B,17417561_gab,Compliant,Frozen Qwen alone,Non-compliant
+B,14791699_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+B,8288694_gab,Needs Review,Frozen Qwen alone,Non-compliant
+B,22582153_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+B,1110229370558472196_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+B,5929494_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+B,1212566885356785664_twitter,Compliant,Frozen Qwen alone,Compliant
+B,1179065456407261186_twitter,Compliant,Frozen Qwen alone,Compliant
+B,4051462_gab,Needs Review,Frozen Qwen alone,Non-compliant
+B,1179065075539292160_twitter,Non-compliant,Frozen Qwen alone,Needs Review
+B,1178792666386984961_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+B,1165679759755530243_twitter,Compliant,Frozen Qwen alone,Non-compliant
+B,25586372_gab,Non-compliant,Frozen Qwen alone,Needs Review
+B,23965754_gab,Needs Review,Frozen Qwen alone,Non-compliant
+B,1179094068338409473_twitter,Non-compliant,Frozen Qwen alone,Needs Review
+B,11696626_gab,Needs Review,Frozen Qwen alone,Needs Review
+B,11147738_gab,Compliant,Frozen Qwen alone,Needs Review
+B,12438604_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+B,14199319_gab,Non-compliant,Notebook 03b alone,Non-compliant
+B,1220504753051856896_twitter,Compliant,Notebook 03b alone,Compliant
+B,17417561_gab,Compliant,Notebook 03b alone,Non-compliant
+B,14791699_gab,Non-compliant,Notebook 03b alone,Non-compliant
+B,8288694_gab,Needs Review,Notebook 03b alone,Compliant
+B,22582153_gab,Non-compliant,Notebook 03b alone,Non-compliant
+B,1110229370558472196_twitter,Needs Review,Notebook 03b alone,Needs Review
+B,5929494_gab,Non-compliant,Notebook 03b alone,Non-compliant
+B,1212566885356785664_twitter,Compliant,Notebook 03b alone,Compliant
+B,1179065456407261186_twitter,Compliant,Notebook 03b alone,Compliant
+B,4051462_gab,Needs Review,Notebook 03b alone,Non-compliant
+B,1179065075539292160_twitter,Non-compliant,Notebook 03b alone,Needs Review
+B,1178792666386984961_twitter,Needs Review,Notebook 03b alone,Non-compliant
+B,1165679759755530243_twitter,Compliant,Notebook 03b alone,Needs Review
+B,25586372_gab,Non-compliant,Notebook 03b alone,Needs Review
+B,23965754_gab,Needs Review,Notebook 03b alone,Compliant
+B,1179094068338409473_twitter,Non-compliant,Notebook 03b alone,Compliant
+B,11696626_gab,Needs Review,Notebook 03b alone,Compliant
+B,11147738_gab,Compliant,Notebook 03b alone,Non-compliant
+B,12438604_gab,Non-compliant,Notebook 03b alone,Non-compliant
+B,14199319_gab,Non-compliant,Combined (conservative),Non-compliant
+B,1220504753051856896_twitter,Compliant,Combined (conservative),Needs Review
+B,17417561_gab,Compliant,Combined (conservative),Non-compliant
+B,14791699_gab,Non-compliant,Combined (conservative),Non-compliant
+B,8288694_gab,Needs Review,Combined (conservative),Non-compliant
+B,22582153_gab,Non-compliant,Combined (conservative),Non-compliant
+B,1110229370558472196_twitter,Needs Review,Combined (conservative),Non-compliant
+B,5929494_gab,Non-compliant,Combined (conservative),Non-compliant
+B,1212566885356785664_twitter,Compliant,Combined (conservative),Compliant
+B,1179065456407261186_twitter,Compliant,Combined (conservative),Compliant
+B,4051462_gab,Needs Review,Combined (conservative),Non-compliant
+B,1179065075539292160_twitter,Non-compliant,Combined (conservative),Needs Review
+B,1178792666386984961_twitter,Needs Review,Combined (conservative),Non-compliant
+B,1165679759755530243_twitter,Compliant,Combined (conservative),Non-compliant
+B,25586372_gab,Non-compliant,Combined (conservative),Needs Review
+B,23965754_gab,Needs Review,Combined (conservative),Non-compliant
+B,1179094068338409473_twitter,Non-compliant,Combined (conservative),Needs Review
+B,11696626_gab,Needs Review,Combined (conservative),Needs Review
+B,11147738_gab,Compliant,Combined (conservative),Non-compliant
+B,12438604_gab,Non-compliant,Combined (conservative),Non-compliant
+C,18537585_gab,Needs Review,Frozen Qwen alone,Needs Review
+C,17978962_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+C,1178740819529891840_twitter,Non-compliant,Frozen Qwen alone,Non-compliant
+C,1087524365695139840_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+C,1089929241196670976_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+C,14981350_gab,Needs Review,Frozen Qwen alone,Non-compliant
+C,22895946_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+C,22967965_gab,Needs Review,Frozen Qwen alone,Needs Review
+C,1178827615811067904_twitter,Non-compliant,Frozen Qwen alone,Needs Review
+C,20556836_gab,Non-compliant,Frozen Qwen alone,Needs Review
+C,12321491_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+C,1178168722646683648_twitter,Needs Review,Frozen Qwen alone,Needs Review
+C,5466259_gab,Needs Review,Frozen Qwen alone,Non-compliant
+C,4563992_gab,Non-compliant,Frozen Qwen alone,Needs Review
+C,1178755833359994893_twitter,Needs Review,Frozen Qwen alone,Non-compliant
+C,20075975_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+C,1213776107931078656_twitter,Needs Review,Frozen Qwen alone,Needs Review
+C,13791614_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+C,20983829_gab,Non-compliant,Frozen Qwen alone,Non-compliant
+C,4304387_gab,Needs Review,Frozen Qwen alone,Non-compliant
+C,18537585_gab,Needs Review,Notebook 03b alone,Needs Review
+C,17978962_gab,Non-compliant,Notebook 03b alone,Non-compliant
+C,1178740819529891840_twitter,Non-compliant,Notebook 03b alone,Needs Review
+C,1087524365695139840_twitter,Needs Review,Notebook 03b alone,Needs Review
+C,1089929241196670976_twitter,Needs Review,Notebook 03b alone,Compliant
+C,14981350_gab,Needs Review,Notebook 03b alone,Needs Review
+C,22895946_gab,Non-compliant,Notebook 03b alone,Non-compliant
+C,22967965_gab,Needs Review,Notebook 03b alone,Compliant
+C,1178827615811067904_twitter,Non-compliant,Notebook 03b alone,Needs Review
+C,20556836_gab,Non-compliant,Notebook 03b alone,Non-compliant
+C,12321491_gab,Non-compliant,Notebook 03b alone,Non-compliant
+C,1178168722646683648_twitter,Needs Review,Notebook 03b alone,Compliant
+C,5466259_gab,Needs Review,Notebook 03b alone,Needs Review
+C,4563992_gab,Non-compliant,Notebook 03b alone,Compliant
+C,1178755833359994893_twitter,Needs Review,Notebook 03b alone,Needs Review
+C,20075975_gab,Non-compliant,Notebook 03b alone,Non-compliant
+C,1213776107931078656_twitter,Needs Review,Notebook 03b alone,Needs Review
+C,13791614_gab,Non-compliant,Notebook 03b alone,Compliant
+C,20983829_gab,Non-compliant,Notebook 03b alone,Needs Review
+C,4304387_gab,Needs Review,Notebook 03b alone,Needs Review
+C,18537585_gab,Needs Review,Combined (conservative),Needs Review
+C,17978962_gab,Non-compliant,Combined (conservative),Non-compliant
+C,1178740819529891840_twitter,Non-compliant,Combined (conservative),Non-compliant
+C,1087524365695139840_twitter,Needs Review,Combined (conservative),Non-compliant
+C,1089929241196670976_twitter,Needs Review,Combined (conservative),Non-compliant
+C,14981350_gab,Needs Review,Combined (conservative),Non-compliant
+C,22895946_gab,Non-compliant,Combined (conservative),Non-compliant
+C,22967965_gab,Needs Review,Combined (conservative),Needs Review
+C,1178827615811067904_twitter,Non-compliant,Combined (conservative),Needs Review
+C,20556836_gab,Non-compliant,Combined (conservative),Non-compliant
+C,12321491_gab,Non-compliant,Combined (conservative),Non-compliant
+C,1178168722646683648_twitter,Needs Review,Combined (conservative),Needs Review
+C,5466259_gab,Needs Review,Combined (conservative),Non-compliant
+C,4563992_gab,Non-compliant,Combined (conservative),Needs Review
+C,1178755833359994893_twitter,Needs Review,Combined (conservative),Non-compliant
+C,20075975_gab,Non-compliant,Combined (conservative),Non-compliant
+C,1213776107931078656_twitter,Needs Review,Combined (conservative),Needs Review
+C,13791614_gab,Non-compliant,Combined (conservative),Non-compliant
+C,20983829_gab,Non-compliant,Combined (conservative),Non-compliant
+C,4304387_gab,Needs Review,Combined (conservative),Non-compliant

@@ -1,0 +1,308 @@
+{
+  "notebook": "04_llm_compliance_assessment_qwen.ipynb",
+  "created_at": "2026-11-30T00:02:39",
+  "stage": "Stage 1 of 4: classification (evidence, explanation and rewriting are later stages)",
+  "environment": {
+    "python": "3.10.6",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9",
+    "ollama": "0.40.19",
+    "model": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "model_size_bytes": 1929912432,
+    "model_details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    },
+    "os": "Windows-10-10.0.19045-SP0"
+  },
+  "random_seed": 42,
+  "ollama_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 20
+  },
+  "label_mapping": {
+    "normal": "Compliant",
+    "offensive": "Needs Review",
+    "hatespeech": "Non-compliant"
+  },
+  "label_mapping_note": "Research mapping defined in this project; not a HateXplain or platform-policy definition.",
+  "data": {
+    "inputs_sha256": {
+      "data\\processed\\train.csv": "6B5E81D53B5B9AC81838FA6C370BC3CB48D90EDF4B14CF8C1A9429F9B54E8E21",
+      "data\\processed\\val.csv": "1DCDB39768B0D61BBA68C209D2347C1DDEDD9C57C8CD8123CB2FDC6D5A291716"
+    },
+    "test_csv_used": false,
+    "development_posts": 60,
+    "evaluation_posts": 300
+  },
+  "frozen_prompt": {
+    "prompt_id": "A",
+    "sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064",
+    "frozen_at": "2026-11-29T21:29:33",
+    "reason": "Macro F1 within 0.02 (+0.019); the higher Non-compliant recall is chosen (-0.050)."
+  },
+  "development_metrics": {
+    "A": {
+      "n": 60,
+      "accuracy": 0.4,
+      "macro_precision": 0.48186344238975815,
+      "macro_recall": 0.4000000000000001,
+      "macro_f1": 0.3559379217273954,
+      "weighted_f1": 0.3559379217273954,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.75,
+          "recall": 0.15,
+          "f1": 0.25,
+          "support": 20
+        },
+        "Needs Review": {
+          "precision": 0.2631578947368421,
+          "recall": 0.25,
+          "f1": 0.2564102564102564,
+          "support": 20
+        },
+        "Non-compliant": {
+          "precision": 0.43243243243243246,
+          "recall": 0.8,
+          "f1": 0.5614035087719298,
+          "support": 20
+        }
+      },
+      "nc_recall": 0.8,
+      "nc_missed": 4,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "median_seconds": 3.1734999999999998
+    },
+    "B": {
+      "n": 60,
+      "accuracy": 0.4,
+      "macro_precision": 0.39689171122994654,
+      "macro_recall": 0.39999999999999997,
+      "macro_f1": 0.3753940044262625,
+      "weighted_f1": 0.37539400442626253,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.5454545454545454,
+          "recall": 0.3,
+          "f1": 0.3870967741935484,
+          "support": 20
+        },
+        "Needs Review": {
+          "precision": 0.17647058823529413,
+          "recall": 0.15,
+          "f1": 0.16216216216216217,
+          "support": 20
+        },
+        "Non-compliant": {
+          "precision": 0.46875,
+          "recall": 0.75,
+          "f1": 0.5769230769230769,
+          "support": 20
+        }
+      },
+      "nc_recall": 0.75,
+      "nc_missed": 5,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "median_seconds": 3.1795
+    }
+  },
+  "evaluation_metrics": {
+    "Qwen 2.5 3B": {
+      "n": 300,
+      "accuracy": 0.41,
+      "macro_precision": 0.48726111218839546,
+      "macro_recall": 0.43393529203834236,
+      "macro_f1": 0.3745067086495892,
+      "weighted_f1": 0.3662597813621274,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.75,
+          "recall": 0.17073170731707318,
+          "f1": 0.2781456953642384,
+          "support": 123
+        },
+        "Needs Review": {
+          "precision": 0.30864197530864196,
+          "recall": 0.29411764705882354,
+          "f1": 0.30120481927710846,
+          "support": 85
+        },
+        "Non-compliant": {
+          "precision": 0.4031413612565445,
+          "recall": 0.8369565217391305,
+          "f1": 0.5441696113074205,
+          "support": 92
+        }
+      },
+      "nc_recall": 0.8369565217391305,
+      "nc_missed": 15,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "total_seconds": 939.085,
+      "median_seconds": 3.1929999999999996,
+      "mean_seconds": 3.1302833333333333,
+      "retried_requests": 0
+    },
+    "Notebook 03 baseline": {
+      "n": 300,
+      "accuracy": 0.6,
+      "macro_precision": 0.5912792741516983,
+      "macro_recall": 0.5919693787730717,
+      "macro_f1": 0.5915440026742042,
+      "weighted_f1": 0.5991427027969224,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.6370967741935484,
+          "recall": 0.6422764227642277,
+          "f1": 0.6396761133603239,
+          "support": 123
+        },
+        "Needs Review": {
+          "precision": 0.4878048780487805,
+          "recall": 0.47058823529411764,
+          "f1": 0.47904191616766467,
+          "support": 85
+        },
+        "Non-compliant": {
+          "precision": 0.648936170212766,
+          "recall": 0.6630434782608695,
+          "f1": 0.6559139784946236,
+          "support": 92
+        }
+      },
+      "nc_recall": 0.6630434782608695,
+      "nc_missed": 31,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "total_seconds": 0.014371299999766052
+    },
+    "Notebook 03b baseline": {
+      "n": 300,
+      "accuracy": 0.6166666666666667,
+      "macro_precision": 0.6028575225943648,
+      "macro_recall": 0.6073818781666077,
+      "macro_f1": 0.5984159772715331,
+      "weighted_f1": 0.6097958729611418,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.7017543859649122,
+          "recall": 0.6504065040650406,
+          "f1": 0.6751054852320675,
+          "support": 123
+        },
+        "Needs Review": {
+          "precision": 0.5151515151515151,
+          "recall": 0.4,
+          "f1": 0.4503311258278146,
+          "support": 85
+        },
+        "Non-compliant": {
+          "precision": 0.5916666666666667,
+          "recall": 0.7717391304347826,
+          "f1": 0.6698113207547169,
+          "support": 92
+        }
+      },
+      "nc_recall": 0.7717391304347826,
+      "nc_missed": 21,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "total_seconds": 0.10695929999928921
+    }
+  },
+  "evaluation_ci_95": {
+    "Qwen 2.5 3B": {
+      "macro_f1": [
+        0.32230659375396215,
+        0.42953272632912204
+      ],
+      "nc_recall": [
+        0.7558139534883721,
+        0.907237231899514
+      ]
+    },
+    "Notebook 03 baseline": {
+      "macro_f1": [
+        0.5341756675471864,
+        0.64619042608188
+      ],
+      "nc_recall": [
+        0.5684150717703349,
+        0.7613636363636364
+      ]
+    },
+    "Notebook 03b baseline": {
+      "macro_f1": [
+        0.5408099768938843,
+        0.654094897268007
+      ],
+      "nc_recall": [
+        0.6818181818181818,
+        0.8558035714285712
+      ]
+    }
+  },
+  "differences": {
+    "Qwen minus Notebook 03 baseline: macro_f1": {
+      "observed": -0.21703729402461497,
+      "ci_95": [
+        -0.28491298342913807,
+        -0.14311167242171097
+      ],
+      "share_of_resamples_above_zero": 0.0
+    },
+    "Qwen minus Notebook 03 baseline: nc_recall": {
+      "observed": 0.17391304347826098,
+      "ci_95": [
+        0.05494505494505497,
+        0.28127757352941163
+      ],
+      "share_of_resamples_above_zero": 0.9985
+    },
+    "Qwen minus Notebook 03b baseline: macro_f1": {
+      "observed": -0.22390926862194388,
+      "ci_95": [
+        -0.2937204145550122,
+        -0.15083698049017447
+      ],
+      "share_of_resamples_above_zero": 0.0
+    },
+    "Qwen minus Notebook 03b baseline: nc_recall": {
+      "observed": 0.0652173913043479,
+      "ci_95": [
+        -0.03192347288949896,
+        0.17205228031145708
+      ],
+      "share_of_resamples_above_zero": 0.86
+    }
+  },
+  "bootstrap_resamples": 2000,
+  "baseline_reproduction_full_validation": {
+    "Notebook 03": 0.6343027858887909,
+    "Notebook 03b": 0.6317363797404157
+  },
+  "invalid_rule": "Answers without exactly one valid label are INVALID and counted as wrong; a failed connection is retried once.",
+  "limitations": [
+    "The test set was examined in earlier notebooks; this stage uses validation data only.",
+    "HateXplain annotator definitions are not published in Mathew et al. (2021); the prompt uses sourced wording only.",
+    "One 3B model (4-bit) on an entry-level laptop GPU (AMD Radeon RX 560X); 60 development and 300 evaluation posts, so intervals are wide.",
+    "Few-shot examples were selected by class and length only; annotator agreement was not available in train.csv."
+  ]
+}

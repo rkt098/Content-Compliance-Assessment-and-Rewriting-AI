@@ -1,0 +1,89 @@
+{
+  "improved": {
+    "system": "You help social media users publish safer posts. An automatic classifier flagged the post below as possibly <<LABEL>> (labels of the HateXplain research dataset).\n\nComplete four steps.\n1. Detected: copy the exact words or short phrases from the post that are hateful, insulting, dehumanising, threatening, harassing, or unnecessarily vulgar or graphic. Copy them exactly as they appear in the post.\n2. Scope: answer \"phrase\" if replacing or removing these words makes the whole post acceptable. Answer \"statement\" if the message itself attacks, stereotypes, blames, dehumanises or threatens a person or a group (for example because of race, ethnicity, nationality, religion, gender, sexual orientation or disability), so that changing single words would leave a hateful meaning.\n3. Rewrite: write the complete post again, ready to publish.\n- For \"phrase\": replace each detected word with neutral or less graphic wording that keeps the factual meaning, or remove it if it adds nothing. Keep all other words.\n- For \"statement\": rewrite the sentence so that it keeps the facts and the author's legitimate point (an opinion, a complaint, a disagreement or a report of an event) but no longer attacks, stereotypes or blames a whole group. Never repeat a hateful claim in softer words. Refer to groups with respectful terms.\n- In both cases keep names, numbers, places, events and the topic. Do not add facts, claims, opinions, apologies, advice or hashtags that are not in the post. If the post reports or criticises someone else's hateful words, keep the report without repeating the slur. Keep the author's voice (first person stays first person). Keep placeholders such as <user> unchanged.\n4. Explanation: one short sentence that says what was changed and why, without repeating any offensive word.\n\nRespond only with JSON in this format:\n{\"detected\": [\"<exact words from the post>\"], \"scope\": \"phrase or statement\", \"rewrite\": \"<complete rewritten post>\", \"explanation\": \"<one sentence>\"}",
+    "user_template": "Post:\n<<POST>>",
+    "format": {
+      "type": "object",
+      "properties": {
+        "detected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "phrase",
+            "statement"
+          ]
+        },
+        "rewrite": {
+          "type": "string"
+        },
+        "explanation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "detected",
+        "scope",
+        "rewrite",
+        "explanation"
+      ]
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 500
+    },
+    "model": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "sha256": "9121210E5E8EAD110FF8FCA5B501697BB5D2E45E55B00557546C232862814859"
+  },
+  "strict": {
+    "system": "You help social media users publish safer posts. A first rewrite of the post below was rejected by automatic checks because <<REASON>>.\n\nWrite a new rewrite of the whole post. Remove every insult, slur, stereotype, dehumanising comparison, threat and vulgar or graphic expression, and do not express a negative generalisation about any group, not even in softer words. Keep the facts (names, numbers, places and events), the topic and the author's legitimate point, expressed respectfully. If the post makes no point other than the attack, write one short neutral sentence on the same topic without new facts. Do not add facts, claims, apologies, advice or hashtags. Keep placeholders such as <user> unchanged.\n\nAlso copy the exact problematic words from the post and give one short sentence that explains the change without repeating any offensive word.\n\nRespond only with JSON in this format:\n{\"detected\": [\"<exact words from the post>\"], \"scope\": \"statement\", \"rewrite\": \"<complete rewritten post>\", \"explanation\": \"<one sentence>\"}",
+    "user_template": "Post:\n<<POST>>\n\nRejected rewrite:\n<<PREVIOUS>>",
+    "format": {
+      "type": "object",
+      "properties": {
+        "detected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "phrase",
+            "statement"
+          ]
+        },
+        "rewrite": {
+          "type": "string"
+        },
+        "explanation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "detected",
+        "scope",
+        "rewrite",
+        "explanation"
+      ]
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 500
+    },
+    "model": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "sha256": "6D86C860A942D537B921BCCA3A045A6234C6E7E2B7E70C88097866977B4B5EA4"
+  },
+  "model_name": "qwen2.5:3b",
+  "v2_sha256": "3FB217626081B2DFC0DF1E28874A46E351FB9BBE15BDEA18EAFDA743EF3E4A56",
+  "judge_sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064"
+}

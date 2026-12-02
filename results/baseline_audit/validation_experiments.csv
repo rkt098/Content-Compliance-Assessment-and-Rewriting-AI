@@ -1,0 +1,6 @@
+model,accuracy,macro_f1,f1_Compliant,f1_Needs Review,f1_Non-compliant,recall_Compliant,recall_Needs Review,recall_Non-compliant,n_features,seconds
+word 1-2 (standard)  [NB03 candidate],0.645,0.6252,0.697,0.4666,0.7121,0.7769,0.4015,0.6965,43685.0,4.2
+word 1-2 (balanced)  [NB03 selected],0.6424,0.6343,0.6827,0.5106,0.7096,0.6897,0.5055,0.7066,43685.0,3.2
+char_wb 2-5 (balanced),0.646,0.639,0.68,0.51,0.7271,0.6769,0.5109,0.7302,56064.0,12.2
+word 1-2 + char_wb 2-5 (balanced),0.6569,0.6487,0.692,0.5191,0.7351,0.7,0.5091,0.7369,99749.0,11.8
+"NB03 selected + class weights [1.0, 0.95, 0.85] (tuned on train OOF)",0.6445,0.6366,0.688,0.5142,0.7074,0.7167,0.5109,0.6728,,

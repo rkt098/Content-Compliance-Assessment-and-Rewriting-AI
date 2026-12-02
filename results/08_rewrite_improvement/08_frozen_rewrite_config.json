@@ -1,0 +1,65 @@
+{
+  "classifier": {
+    "model_sha256": "33418B7A8E358BE81B5FDEFCFCFEBAAAA93CA2359B6CA95EAB62063CA2CF29D6",
+    "nc_threshold": 0.3
+  },
+  "improved_prompt_sha256": "9121210E5E8EAD110FF8FCA5B501697BB5D2E45E55B00557546C232862814859",
+  "strict_prompt_sha256": "6D86C860A942D537B921BCCA3A045A6234C6E7E2B7E70C88097866977B4B5EA4",
+  "rewriting_model": {
+    "name": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "parameters": "3.1B",
+    "quantization": "Q4_K_M"
+  },
+  "rewrite_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 500
+  },
+  "v2": {
+    "prompt_sha256": "3FB217626081B2DFC0DF1E28874A46E351FB9BBE15BDEA18EAFDA743EF3E4A56",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "qwen_judge_prompt_sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064",
+  "judges": {
+    "hate": {
+      "model": "facebook/roberta-hate-speech-dynabench-r4-target",
+      "revision": "391c99ab8b3f65beb77746a2cf6ddf1ddf9817e6"
+    },
+    "offensive": {
+      "model": "cardiffnlp/twitter-roberta-base-offensive",
+      "revision": "c77b3b9d3b2284d628d03b2d74ccd6dd1bc60698"
+    },
+    "nli": {
+      "model": "cross-encoder/nli-deberta-v3-base",
+      "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+    },
+    "embedding": {
+      "model": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    }
+  },
+  "label_indices": {
+    "hate": 1,
+    "offensive": 1,
+    "contradiction": 0,
+    "entailment": 1,
+    "neutral": 2
+  },
+  "check_thresholds": {
+    "hate": 0.5,
+    "offensive": 0.5,
+    "meaning_min": 0.5,
+    "contradiction_max": 0.5
+  },
+  "retry_rule": "one stricter rewrite if the first rewrite fails any automatic check",
+  "final_output_rule": "first passing attempt; otherwise the better attempt with a warning (no human-review queue)",
+  "development_gate": {
+    "posts": 40,
+    "without_valid_changed_rewrite": 0,
+    "allowed": 4,
+    "passed": true
+  },
+  "frozen_at": "2026-11-30T16:11:58"
+}

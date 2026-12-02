@@ -1,0 +1,138 @@
+{
+  "chosen_prompt": "A",
+  "prompt_sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064",
+  "reason": "Macro F1 within 0.02 (+0.019); the higher Non-compliant recall is chosen (-0.050).",
+  "selection_rule": "Higher development macro F1; if within 0.02, higher Non-compliant recall; if still tied, the zero-shot prompt.",
+  "development_metrics": {
+    "A": {
+      "n": 60,
+      "accuracy": 0.4,
+      "macro_precision": 0.48186344238975815,
+      "macro_recall": 0.4000000000000001,
+      "macro_f1": 0.3559379217273954,
+      "weighted_f1": 0.3559379217273954,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.75,
+          "recall": 0.15,
+          "f1": 0.25,
+          "support": 20
+        },
+        "Needs Review": {
+          "precision": 0.2631578947368421,
+          "recall": 0.25,
+          "f1": 0.2564102564102564,
+          "support": 20
+        },
+        "Non-compliant": {
+          "precision": 0.43243243243243246,
+          "recall": 0.8,
+          "f1": 0.5614035087719298,
+          "support": 20
+        }
+      },
+      "nc_recall": 0.8,
+      "nc_missed": 4,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "median_seconds": 3.1734999999999998
+    },
+    "B": {
+      "n": 60,
+      "accuracy": 0.4,
+      "macro_precision": 0.39689171122994654,
+      "macro_recall": 0.39999999999999997,
+      "macro_f1": 0.3753940044262625,
+      "weighted_f1": 0.37539400442626253,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.5454545454545454,
+          "recall": 0.3,
+          "f1": 0.3870967741935484,
+          "support": 20
+        },
+        "Needs Review": {
+          "precision": 0.17647058823529413,
+          "recall": 0.15,
+          "f1": 0.16216216216216217,
+          "support": 20
+        },
+        "Non-compliant": {
+          "precision": 0.46875,
+          "recall": 0.75,
+          "f1": 0.5769230769230769,
+          "support": 20
+        }
+      },
+      "nc_recall": 0.75,
+      "nc_missed": 5,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "median_seconds": 3.1795
+    }
+  },
+  "development_post_ids": [
+    "1195483456354095104_twitter",
+    "1178755135830446081_twitter",
+    "17034621_gab",
+    "1089569255111176192_twitter",
+    "8715988_gab",
+    "20557451_gab",
+    "1178752135816724481_twitter",
+    "27189166_gab",
+    "27586727_gab",
+    "5652188_gab",
+    "1084068435330387969_twitter",
+    "2755794_gab",
+    "11648559_gab",
+    "1259080047949946880_twitter",
+    "12636494_gab",
+    "1179098860792291329_twitter",
+    "1179085120764076033_twitter",
+    "1178025446560223232_twitter",
+    "23620291_gab",
+    "1179101985670389760_twitter",
+    "14874848_gab",
+    "1179059849042239489_twitter",
+    "6834135_gab",
+    "13805216_gab",
+    "9213338_gab",
+    "1165438746663280640_twitter",
+    "1178823426938724353_twitter",
+    "12653895_gab",
+    "1182614622857089024_twitter",
+    "2114381_gab",
+    "12918273_gab",
+    "1089682499406577664_twitter",
+    "25194119_gab",
+    "16956046_gab",
+    "1246266960943472640_twitter",
+    "1228049932654759936_twitter",
+    "13907983_gab",
+    "18743168_gab",
+    "27033411_gab",
+    "13034748_gab",
+    "1178685260676108290_twitter",
+    "1186055160096808965_twitter",
+    "23121135_gab",
+    "1124019956914577416_twitter",
+    "27463557_gab",
+    "1178649070388367361_twitter",
+    "1165563531384672257_twitter",
+    "14257831_gab",
+    "27980196_gab",
+    "1178840783094304769_twitter",
+    "11814773_gab",
+    "1160643688306900992_twitter",
+    "7930207_gab",
+    "1184433608599232512_twitter",
+    "1106631953745244160_twitter",
+    "8927382_gab",
+    "7244045_gab",
+    "11912871_gab",
+    "22124962_gab",
+    "1264476527552389123_twitter"
+  ],
+  "prompt_record_sha256": "A7C35A7F5A52A3194007A1D5DB3C9AF076A00A5818C4712C74C6E39E715D2096",
+  "frozen_at": "2026-11-29T21:29:33"
+}

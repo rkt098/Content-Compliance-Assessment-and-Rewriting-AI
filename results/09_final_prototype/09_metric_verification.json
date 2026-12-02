@@ -1,0 +1,102 @@
+{
+  "source": "results/03b_improved_baseline_metrics.json -> test.results['03b word+char, t = 0.30'] (identical to results/07_final_evaluation_metrics.json -> classification)",
+  "test_posts": 1920,
+  "confusion_matrix_rows_true_cols_pred": [
+    [
+      545,
+      135,
+      99
+    ],
+    [
+      149,
+      232,
+      166
+    ],
+    [
+      43,
+      57,
+      494
+    ]
+  ],
+  "class_order": [
+    "Compliant",
+    "Needs Review",
+    "Non-compliant"
+  ],
+  "accuracy": 0.6619791666666667,
+  "macro_precision": 0.6458368658361312,
+  "macro_recall": 0.6517987831974185,
+  "macro_f1": 0.6423614534754646,
+  "weighted_f1": 0.6537725529574304,
+  "per_class_one_vs_rest": {
+    "Compliant": {
+      "TP": 545,
+      "FP": 192,
+      "FN": 234,
+      "TN": 949,
+      "precision": 0.7394843962008141,
+      "recall": 0.699614890885751,
+      "f1": 0.7189973614775726,
+      "support": 779
+    },
+    "Needs Review": {
+      "TP": 232,
+      "FP": 192,
+      "FN": 315,
+      "TN": 1181,
+      "precision": 0.5471698113207547,
+      "recall": 0.42413162705667273,
+      "f1": 0.47785787847579814,
+      "support": 547
+    },
+    "Non-compliant": {
+      "TP": 494,
+      "FP": 265,
+      "FN": 100,
+      "TN": 1061,
+      "precision": 0.6508563899868248,
+      "recall": 0.8316498316498316,
+      "f1": 0.7302291204730229,
+      "support": 594
+    }
+  },
+  "binary_flagged_vs_compliant": {
+    "positive": [
+      "Needs Review",
+      "Non-compliant"
+    ],
+    "TP": 949,
+    "FP": 234,
+    "FN": 192,
+    "TN": 545,
+    "accuracy": 0.778125,
+    "precision": 0.8021978021978022,
+    "recall": 0.8317265556529361,
+    "f1": 0.8166953528399312
+  },
+  "binary_non_compliant_vs_rest": {
+    "positive": [
+      "Non-compliant"
+    ],
+    "TP": 494,
+    "FP": 265,
+    "FN": 100,
+    "TN": 1061,
+    "accuracy": 0.8098958333333334,
+    "precision": 0.6508563899868248,
+    "recall": 0.8316498316498316,
+    "f1": 0.7302291204730229
+  },
+  "other_saved_entries_not_authoritative": {
+    "NB03 baseline (word)": {
+      "accuracy": 0.6645833333333333,
+      "macro_f1": 0.6537275272828317
+    },
+    "03b word+char (unadjusted) [transparency only]": {
+      "accuracy": 0.6744791666666666,
+      "macro_f1": 0.6620726380275602
+    }
+  },
+  "checks": "all values recomputed from the saved confusion matrix match both saved files (tolerance 1e-12)",
+  "verified_at": "2026-11-30T17:47:31"
+}

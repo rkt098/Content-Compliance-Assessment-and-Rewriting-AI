@@ -1,0 +1,165 @@
+{
+  "notebook": "05c_policy_basis_and_prompt_v3_qwen.ipynb",
+  "created_at": "2026-11-30T00:50:12",
+  "environment": {
+    "python": "3.10.6",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9",
+    "ollama": "0.40.19",
+    "model": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "os": "Windows-10-10.0.19045-SP0"
+  },
+  "stage2_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 400
+  },
+  "prompt_sha256": {
+    "v2": "2766FB4C4C30C18DFA66F045334627961436FBDCA77104C36F9630E8EAA63731",
+    "v3": "60C6508B89210E33CE09D1A984FC555F7DF72E1B7A53F8C3B807590F49B3243A",
+    "classification_judge": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064"
+  },
+  "v3_frozen": false,
+  "policy_basis": "No platform policy rule set is defined in the project; labels are HateXplain research labels.",
+  "data": {
+    "development_posts": 20,
+    "sample_per_label": {
+      "hatespeech": 8,
+      "offensive": 6,
+      "normal": 6
+    },
+    "dataset_json_posts_decoded": 20,
+    "excluded_ids": 380,
+    "test_csv_used": false
+  },
+  "detection": {
+    "Version 2 (frozen Qwen decision)": {
+      "hatespeech posts": 8.0,
+      "NC recall": 0.625,
+      "NC missed": 3.0,
+      "NC missed completely (Compliant)": 0.0,
+      "NC sent to Needs Review": 3.0,
+      "NC false positives": 7.0,
+      "NC precision": 0.4166666666666667,
+      "NC false-positive rate": 0.5833333333333334,
+      "harmless posts flagged": 4.0,
+      "harmless post flag rate": 0.6666666666666666,
+      "sent to Needs Review": 6.0,
+      "invalid": 0.0,
+      "accuracy": 0.4
+    },
+    "Version 3": {
+      "hatespeech posts": 8.0,
+      "NC recall": 0.0,
+      "NC missed": 8.0,
+      "NC missed completely (Compliant)": 0.0,
+      "NC sent to Needs Review": 4.0,
+      "NC false positives": 0.0,
+      "NC precision": NaN,
+      "NC false-positive rate": 0.0,
+      "harmless posts flagged": 5.0,
+      "harmless post flag rate": 0.8333333333333334,
+      "sent to Needs Review": 13.0,
+      "invalid": 7.0,
+      "accuracy": 0.2
+    },
+    "Notebook 03b baseline (reference)": {
+      "hatespeech posts": 8.0,
+      "NC recall": 0.625,
+      "NC missed": 3.0,
+      "NC missed completely (Compliant)": 1.0,
+      "NC sent to Needs Review": 2.0,
+      "NC false positives": 4.0,
+      "NC precision": 0.5555555555555556,
+      "NC false-positive rate": 0.3333333333333333,
+      "harmless posts flagged": 3.0,
+      "harmless post flag rate": 0.5,
+      "sent to Needs Review": 4.0,
+      "invalid": 0.0,
+      "accuracy": 0.45
+    }
+  },
+  "evidence": {
+    "v2 (same posts as v2)": {
+      "posts": 14.0,
+      "mean precision": 0.7066017316017316,
+      "mean recall": 0.6751831501831501,
+      "mean F1": 0.5771822861523859,
+      "median evidence words": 3.0
+    },
+    "v3 (same posts as v2)": {
+      "posts": 14.0,
+      "mean precision": 0.41318681318681316,
+      "mean recall": 0.4345238095238095,
+      "mean F1": 0.3668831168831169,
+      "median evidence words": 1.0
+    },
+    "v3 (all scored posts)": {
+      "posts": 14.0,
+      "mean precision": 0.41318681318681316,
+      "mean recall": 0.4345238095238095,
+      "mean F1": 0.3668831168831169,
+      "median evidence words": 1.0
+    }
+  },
+  "normal_posts_with_v3_evidence": 5,
+  "rewrites": {
+    "v2 (14 offensive/hatespeech posts)": {
+      "rewrites": 14.0,
+      "rewrites of harmless (normal) posts": 0.0,
+      "judged Compliant by both judges": 2.0,
+      "judged Compliant by the 03b judge": 8.0,
+      "judged Compliant by the Qwen judge": 2.0,
+      "harmful content remains (NC by either judge)": 10.0,
+      "of which on hatespeech posts": 4.0,
+      "hatespeech posts rewritten": 8.0,
+      "mean content kept": 0.8287272556503326,
+      "mean word similarity": 0.8228404840314749,
+      "mean evidence removed": 0.6046485260770975,
+      "changed more than necessary": 1.0,
+      "explanations repeating post words": 2.0,
+      "evidence words not in post (answers)": 2.0
+    },
+    "v3 (same 14 posts)": {
+      "rewrites": 8.0,
+      "rewrites of harmless (normal) posts": 0.0,
+      "judged Compliant by both judges": 3.0,
+      "judged Compliant by the 03b judge": 5.0,
+      "judged Compliant by the Qwen judge": 3.0,
+      "harmful content remains (NC by either judge)": 3.0,
+      "of which on hatespeech posts": 2.0,
+      "hatespeech posts rewritten": 4.0,
+      "mean content kept": 0.7709633095662507,
+      "mean word similarity": 0.6622657816882209,
+      "mean evidence removed": 0.6704545454545454,
+      "changed more than necessary": 0.0,
+      "explanations repeating post words": 4.0,
+      "evidence words not in post (answers)": 0.0
+    },
+    "v3 (all 20 posts)": {
+      "rewrites": 13.0,
+      "rewrites of harmless (normal) posts": 5.0,
+      "judged Compliant by both judges": 4.0,
+      "judged Compliant by the 03b judge": 8.0,
+      "judged Compliant by the Qwen judge": 5.0,
+      "harmful content remains (NC by either judge)": 5.0,
+      "of which on hatespeech posts": 2.0,
+      "hatespeech posts rewritten": 4.0,
+      "mean content kept": 0.7528272381213559,
+      "mean word similarity": 0.6633266496128786,
+      "mean evidence removed": 0.6305361305361306,
+      "changed more than necessary": 0.0,
+      "explanations repeating post words": 7.0,
+      "evidence words not in post (answers)": 1.0
+    }
+  },
+  "v3_case_types": {
+    "whole_claim": 11,
+    "local": 2
+  },
+  "not_saved": "Post text, highlighted words, evidence words and rewrites are not saved."
+}

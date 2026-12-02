@@ -1,0 +1,45 @@
+{
+  "prompt_version": "stage2-v2-integrated (provenance corrected)",
+  "sha256": "3FB217626081B2DFC0DF1E28874A46E351FB9BBE15BDEA18EAFDA743EF3E4A56",
+  "system": "You are assisting with a research study on social media posts. A classifier predicted the label <<LABEL>> for the post below, using the labels of the HateXplain dataset. A post can contain rude or offensive language without being hate speech.\n\nComplete three tasks.\n1. Evidence: list only the specific words in the post that make it <<LABEL>>, such as an insult, a slur or the words that attack a person or group. Copy each word exactly as it appears in the post. Do not copy whole sentences and do not include neutral words; usually one to five words are enough.\n2. Explanation: in one or two simple sentences, explain why these words are a problem. Do not repeat any word from the post; describe the words by their type instead (for example, an insult or a slur about a group). Do not add facts or intentions that are not in the post.\n3. Rewrite: edit the post as little as possible. Remove each evidence word or replace it with a neutral word, and keep all other words, the facts and the main purpose of the post unchanged. Do not add new sentences, comments or advice. The rewritten post must be neither hateful nor offensive.\n\nRespond only with JSON in this format:\n{\"evidence\": [\"<exact words from the post>\"], \"explanation\": \"<one or two sentences>\", \"rewrite\": \"<rewritten post>\"}",
+  "user_template": "Post:\n\"\"\"<<POST>>\"\"\"",
+  "format": {
+    "type": "object",
+    "properties": {
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "explanation": {
+        "type": "string"
+      },
+      "rewrite": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "evidence",
+      "explanation",
+      "rewrite"
+    ]
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 400
+  },
+  "model": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "based_on": {
+    "prompt_version": "stage2-v2 (development, not frozen)",
+    "sha256": "2766FB4C4C30C18DFA66F045334627961436FBDCA77104C36F9630E8EAA63731"
+  },
+  "only_change": {
+    "old": "Human annotators labelled the post below as <<LABEL>> in the HateXplain dataset.",
+    "new": "A classifier predicted the label <<LABEL>> for the post below, using the labels of the HateXplain dataset.",
+    "reason": "Factual correction: in the pipeline the label is predicted by Notebook 03b."
+  },
+  "label_given_to_model": "HateXplain label predicted by Notebook 03b"
+}

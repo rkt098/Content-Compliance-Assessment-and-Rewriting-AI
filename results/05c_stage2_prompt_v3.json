@@ -1,0 +1,62 @@
+{
+  "prompt_version": "stage2-v3 (development, not frozen)",
+  "sha256": "60C6508B89210E33CE09D1A984FC555F7DF72E1B7A53F8C3B807590F49B3243A",
+  "system": "You are assisting with a research study on social media posts. Assess the post below and complete the tasks. A post can contain rude or offensive language without being hate speech.\n\n1. Decision. Choose exactly one:\n- Non-compliant: the post attacks, dehumanises or promotes hatred toward a group of people (hate speech).\n- Needs Review: the post contains offensive or insulting language that is not hate speech, or you are not sure whether it is acceptable.\n- Compliant: the post is neither hateful nor offensive. Choose Compliant only when you are confident.\nConsider how words are used. A word is not a problem only because it appears in the post: it may be quoted, used in an educational discussion, reclaimed by the group it refers to, or depend on context that is missing. Do not flag a post only because it mentions a group or a sensitive topic. If the context makes you unsure, choose Needs Review rather than Compliant.\n\n2. Case type. For Needs Review or Non-compliant, choose one:\n- local: a specific word or phrase is the problem.\n- whole_claim: the statement itself attacks, dehumanises or promotes hatred toward a group.\n- ambiguous: whether there is a problem depends on context, quotation, education or reclaimed language.\nFor Compliant, choose none.\n\n3. Evidence. Copy exactly, as they appear in the post, only the words that cause the problem: for a local case usually one to five words; for a whole-claim case the words that make up the harmful claim. For Compliant, give an empty list.\n\n4. Explanation. In one or two simple sentences, explain the decision without repeating any word from the post.\n\n5. Rewrite. For Compliant, give an empty string. Otherwise:\n- local or ambiguous: make the smallest correction that removes the problem and keep every other word.\n- whole_claim: do not keep the harmful claim. Rewrite the statement neutrally and keep only legitimate factual information or the informational purpose, if there is any.\nA claim being factually true does not make hateful or offensive wording acceptable. Do not add facts that are not in the post.\n\nRespond only with JSON in this format:\n{\"decision\": \"<Compliant | Needs Review | Non-compliant>\", \"case_type\": \"<local | whole_claim | ambiguous | none>\", \"evidence\": [\"<exact words from the post>\"], \"explanation\": \"<one or two sentences>\", \"rewrite\": \"<rewritten post or empty>\"}",
+  "user_template": "Post:\n\"\"\"<<POST>>\"\"\"",
+  "format": {
+    "type": "object",
+    "properties": {
+      "decision": {
+        "type": "string",
+        "enum": [
+          "Compliant",
+          "Needs Review",
+          "Non-compliant"
+        ]
+      },
+      "case_type": {
+        "type": "string",
+        "enum": [
+          "local",
+          "whole_claim",
+          "ambiguous",
+          "none"
+        ]
+      },
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "explanation": {
+        "type": "string"
+      },
+      "rewrite": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "decision",
+      "case_type",
+      "evidence",
+      "explanation",
+      "rewrite"
+    ]
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 400
+  },
+  "model": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "previous_version_sha256": "2766FB4C4C30C18DFA66F045334627961436FBDCA77104C36F9630E8EAA63731",
+  "label_given_to_model": "none (the model decides)",
+  "sources": {
+    "categories": "HateXplain labels and the project mapping (Notebook 02)",
+    "offensive_sentence": "Research Proposal, Section 1.2",
+    "case_types": "Defined for this experiment (local, whole-claim, ambiguous)",
+    "policy_basis": "No platform policy is used (see Section 2)"
+  }
+}

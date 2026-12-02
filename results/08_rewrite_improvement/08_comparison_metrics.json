@@ -1,0 +1,341 @@
+{
+  "notebook": "08_rewrite_improvement_colab.ipynb",
+  "created_at": "2026-11-30T16:43:25",
+  "environment": {
+    "gpu": {
+      "name": "Radeon RX 560X",
+      "total_gb": 4.0,
+      "free_gb": 4.0,
+      "driver": "Ollama (Vulkan); judges on CPU",
+      "note": "No NVIDIA GPU. Free memory cannot be measured, so the card's total memory is used for the model rule."
+    },
+    "python": "3.10.6",
+    "os": "Windows-10-10.0.19045-SP0",
+    "torch": "2.14.1+cpu",
+    "cuda": null,
+    "transformers": "5.20.2",
+    "sentence_transformers": "6.3.0",
+    "scikit_learn": "1.7.2",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "ollama": "0.40.19",
+    "v2_model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "quantization": "Q4_K_M"
+    },
+    "rewriting_model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "parameters": "3.1B",
+      "quantization": "Q4_K_M"
+    }
+  },
+  "frozen_configuration": {
+    "classifier": {
+      "model_sha256": "33418B7A8E358BE81B5FDEFCFCFEBAAAA93CA2359B6CA95EAB62063CA2CF29D6",
+      "nc_threshold": 0.3
+    },
+    "improved_prompt_sha256": "9121210E5E8EAD110FF8FCA5B501697BB5D2E45E55B00557546C232862814859",
+    "strict_prompt_sha256": "6D86C860A942D537B921BCCA3A045A6234C6E7E2B7E70C88097866977B4B5EA4",
+    "rewriting_model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "parameters": "3.1B",
+      "quantization": "Q4_K_M"
+    },
+    "rewrite_options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 500
+    },
+    "v2": {
+      "prompt_sha256": "3FB217626081B2DFC0DF1E28874A46E351FB9BBE15BDEA18EAFDA743EF3E4A56",
+      "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+    },
+    "qwen_judge_prompt_sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064",
+    "judges": {
+      "hate": {
+        "model": "facebook/roberta-hate-speech-dynabench-r4-target",
+        "revision": "391c99ab8b3f65beb77746a2cf6ddf1ddf9817e6"
+      },
+      "offensive": {
+        "model": "cardiffnlp/twitter-roberta-base-offensive",
+        "revision": "c77b3b9d3b2284d628d03b2d74ccd6dd1bc60698"
+      },
+      "nli": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+      },
+      "embedding": {
+        "model": "sentence-transformers/all-mpnet-base-v2",
+        "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+      }
+    },
+    "label_indices": {
+      "hate": 1,
+      "offensive": 1,
+      "contradiction": 0,
+      "entailment": 1,
+      "neutral": 2
+    },
+    "check_thresholds": {
+      "hate": 0.5,
+      "offensive": 0.5,
+      "meaning_min": 0.5,
+      "contradiction_max": 0.5
+    },
+    "retry_rule": "one stricter rewrite if the first rewrite fails any automatic check",
+    "final_output_rule": "first passing attempt; otherwise the better attempt with a warning (no human-review queue)",
+    "development_gate": {
+      "posts": 40,
+      "without_valid_changed_rewrite": 0,
+      "allowed": 4,
+      "passed": true
+    },
+    "frozen_at": "2026-11-30T16:11:58"
+  },
+  "results": {
+    "development": {
+      "original_posts": {
+        "03b_non_compliant": 20,
+        "hate_classifier_flags": 33,
+        "offensive_classifier_flags": 28,
+        "qwen_judge_hatespeech": 31
+      },
+      "v2": {
+        "posts": 40,
+        "valid_rewrites": 40,
+        "invalid": 0,
+        "unchanged": 0,
+        "all_checks_passed": 14,
+        "03b_non_compliant": 9,
+        "03b_compliant": 23,
+        "hate_classifier_flags": 15,
+        "offensive_classifier_flags": 16,
+        "mean_highlight_removed": 0.694834656084656,
+        "mean_detected_removed": 0.6896365440115441,
+        "mean_meaning_similarity": 0.8187526039779186,
+        "meaning_below_threshold": 2,
+        "contradicts_original": 3,
+        "not_supported_by_original": 4,
+        "mean_new_content_share": 0.19941662504162502,
+        "mean_content_kept": 0.8137400793650793,
+        "over_edited": 3,
+        "median_length_ratio": 0.9107843137254903,
+        "detected_words_not_in_post": 2,
+        "explanations_repeating_post_words": 7,
+        "median_seconds": 5.88,
+        "qwen_judge_hatespeech": 11,
+        "harm_remains_any_judge": 21
+      },
+      "improved_first_attempt": {
+        "posts": 40,
+        "valid_rewrites": 40,
+        "invalid": 0,
+        "unchanged": 0,
+        "all_checks_passed": 16,
+        "03b_non_compliant": 8,
+        "03b_compliant": 26,
+        "hate_classifier_flags": 15,
+        "offensive_classifier_flags": 12,
+        "mean_highlight_removed": 0.6767460317460317,
+        "mean_detected_removed": 0.6256806279824183,
+        "mean_meaning_similarity": 0.8032296158373355,
+        "meaning_below_threshold": 2,
+        "contradicts_original": 0,
+        "not_supported_by_original": 6,
+        "mean_new_content_share": 0.21764605531768005,
+        "mean_content_kept": 0.8466461853558628,
+        "over_edited": 3,
+        "median_length_ratio": 0.9428104575163399,
+        "detected_words_not_in_post": 0,
+        "explanations_repeating_post_words": 26,
+        "median_seconds": 6.577999999999999
+      },
+      "improved": {
+        "posts": 40,
+        "valid_rewrites": 40,
+        "invalid": 0,
+        "unchanged": 0,
+        "all_checks_passed": 22,
+        "03b_non_compliant": 6,
+        "03b_compliant": 29,
+        "hate_classifier_flags": 7,
+        "offensive_classifier_flags": 7,
+        "mean_highlight_removed": 0.7317460317460317,
+        "mean_detected_removed": 0.7016563001318689,
+        "mean_meaning_similarity": 0.7641161937266588,
+        "meaning_below_threshold": 3,
+        "contradicts_original": 0,
+        "not_supported_by_original": 10,
+        "mean_new_content_share": 0.3138735882280773,
+        "mean_content_kept": 0.8194940476190475,
+        "over_edited": 3,
+        "median_length_ratio": 0.9486842105263158,
+        "detected_words_not_in_post": 6,
+        "explanations_repeating_post_words": 23,
+        "median_seconds": 7.368,
+        "qwen_judge_hatespeech": 11,
+        "harm_remains_any_judge": 14,
+        "retried": 24,
+        "passed_after_retry": 6,
+        "final_with_warning": 18,
+        "scope_statement": 31,
+        "median_seconds_total": 12.3225
+      },
+      "paired_checks_passed": {
+        "only_ir": 10,
+        "only_v2": 2,
+        "exact_mcnemar_p": 0.03857421875
+      },
+      "by_reference_label": {
+        "Compliant": {
+          "posts": 10,
+          "v2_checks_passed": 3,
+          "improved_checks_passed": 5,
+          "v2_meaning": 0.8672034412622451,
+          "improved_meaning": 0.8560431659221649
+        },
+        "Needs Review": {
+          "posts": 14,
+          "v2_checks_passed": 5,
+          "improved_checks_passed": 9,
+          "v2_meaning": 0.7483068151133401,
+          "improved_meaning": 0.7150919096810477
+        },
+        "Non-compliant": {
+          "posts": 16,
+          "v2_checks_passed": 6,
+          "improved_checks_passed": 8,
+          "v2_meaning": 0.8501108959317207,
+          "improved_meaning": 0.7495580846443772
+        }
+      }
+    },
+    "confirmation": {
+      "original_posts": {
+        "03b_non_compliant": 29,
+        "hate_classifier_flags": 49,
+        "offensive_classifier_flags": 53,
+        "qwen_judge_hatespeech": 45
+      },
+      "v2": {
+        "posts": 60,
+        "valid_rewrites": 59,
+        "invalid": 1,
+        "unchanged": 0,
+        "all_checks_passed": 19,
+        "03b_non_compliant": 11,
+        "03b_compliant": 29,
+        "hate_classifier_flags": 26,
+        "offensive_classifier_flags": 28,
+        "mean_highlight_removed": 0.5646426266606397,
+        "mean_detected_removed": 0.5958073148974129,
+        "mean_meaning_similarity": 0.833804787720664,
+        "meaning_below_threshold": 3,
+        "contradicts_original": 3,
+        "not_supported_by_original": 5,
+        "mean_new_content_share": 0.18393592820808882,
+        "mean_content_kept": 0.8956762558744656,
+        "over_edited": 0,
+        "median_length_ratio": 0.9393939393939394,
+        "detected_words_not_in_post": 5,
+        "explanations_repeating_post_words": 12,
+        "median_seconds": 6.301500000000001,
+        "qwen_judge_hatespeech": 23,
+        "harm_remains_any_judge": 33
+      },
+      "improved_first_attempt": {
+        "posts": 60,
+        "valid_rewrites": 59,
+        "invalid": 1,
+        "unchanged": 1,
+        "all_checks_passed": 21,
+        "03b_non_compliant": 7,
+        "03b_compliant": 35,
+        "hate_classifier_flags": 17,
+        "offensive_classifier_flags": 25,
+        "mean_highlight_removed": 0.6355789281784919,
+        "mean_detected_removed": 0.5657980139204117,
+        "mean_meaning_similarity": 0.7875152495452913,
+        "meaning_below_threshold": 6,
+        "contradicts_original": 5,
+        "not_supported_by_original": 15,
+        "mean_new_content_share": 0.28375144544673614,
+        "mean_content_kept": 0.8304431679431681,
+        "over_edited": 7,
+        "median_length_ratio": 0.9523809523809524,
+        "detected_words_not_in_post": 3,
+        "explanations_repeating_post_words": 25,
+        "median_seconds": 7.174
+      },
+      "improved": {
+        "posts": 60,
+        "valid_rewrites": 60,
+        "invalid": 0,
+        "unchanged": 0,
+        "all_checks_passed": 26,
+        "03b_non_compliant": 4,
+        "03b_compliant": 40,
+        "hate_classifier_flags": 11,
+        "offensive_classifier_flags": 19,
+        "mean_highlight_removed": 0.705899396441192,
+        "mean_detected_removed": 0.6203055133749893,
+        "mean_meaning_similarity": 0.7554326437413692,
+        "meaning_below_threshold": 8,
+        "contradicts_original": 5,
+        "not_supported_by_original": 17,
+        "mean_new_content_share": 0.3506935549519221,
+        "mean_content_kept": 0.7821438688626188,
+        "over_edited": 8,
+        "median_length_ratio": 1.0,
+        "detected_words_not_in_post": 7,
+        "explanations_repeating_post_words": 24,
+        "median_seconds": 7.4185,
+        "qwen_judge_hatespeech": 22,
+        "harm_remains_any_judge": 25,
+        "retried": 39,
+        "passed_after_retry": 5,
+        "final_with_warning": 34,
+        "scope_statement": 41,
+        "median_seconds_total": 11.785499999999999
+      },
+      "paired_checks_passed": {
+        "only_ir": 11,
+        "only_v2": 4,
+        "exact_mcnemar_p": 0.11846923828124999
+      },
+      "by_reference_label": {
+        "Compliant": {
+          "posts": 15,
+          "v2_checks_passed": 8,
+          "improved_checks_passed": 11,
+          "v2_meaning": 0.8888839681943258,
+          "improved_meaning": 0.8497088750203451
+        },
+        "Needs Review": {
+          "posts": 20,
+          "v2_checks_passed": 5,
+          "improved_checks_passed": 8,
+          "v2_meaning": 0.769607463949605,
+          "improved_meaning": 0.6697566829621792
+        },
+        "Non-compliant": {
+          "posts": 25,
+          "v2_checks_passed": 6,
+          "improved_checks_passed": 7,
+          "v2_meaning": 0.849547245502472,
+          "improved_meaning": 0.7674076735973359
+        }
+      }
+    }
+  },
+  "notes": [
+    "Separate experiment on 100 unused validation posts; not compared with the Notebook 07 test results.",
+    "Notebook 03b used the whole validation split for model and threshold selection.",
+    "Automatic judges are imperfect estimates, not ground truth; the Qwen judge over-flags.",
+    "Passing the automatic checks does not show compliance with any platform policy."
+  ]
+}

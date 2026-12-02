@@ -1,0 +1,31 @@
+{
+  "gpu": {
+    "name": "Radeon RX 560X",
+    "total_gb": 4.0,
+    "free_gb": 4.0,
+    "driver": "Ollama (Vulkan); judges on CPU",
+    "note": "No NVIDIA GPU. Free memory cannot be measured, so the card's total memory is used for the model rule."
+  },
+  "python": "3.10.6",
+  "os": "Windows-10-10.0.19045-SP0",
+  "torch": "2.14.1+cpu",
+  "cuda": null,
+  "transformers": "5.20.2",
+  "sentence_transformers": "6.3.0",
+  "scikit_learn": "1.7.2",
+  "pandas": "2.3.3",
+  "numpy": "2.2.6",
+  "ollama": "0.40.19",
+  "v2_model": {
+    "name": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "quantization": "Q4_K_M"
+  },
+  "rewriting_model": {
+    "name": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "parameters": "3.1B",
+    "quantization": "Q4_K_M"
+  },
+  "recorded_at": "2026-11-30T15:51:46"
+}

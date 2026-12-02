@@ -1,0 +1,18 @@
+# Prototype and tests. Python 3.10 (versions used for the dissertation runs on Windows 10, CPU only).
+# For the notebooks also install requirements-notebooks.txt.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2      # must match: the saved 03b model was trained with this version
+joblib==1.6.0
+torch==2.14.1            # CPU build is sufficient
+transformers==5.20.2
+sentence-transformers==6.3.0
+tokenizers==0.23.3
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==7.36.2
+huggingface_hub==2.5.0
+streamlit==1.65.0         # local web interface (app.py)
+# The language model runs in Ollama (https://ollama.com), not through pip:
+#   ollama pull qwen2.5:3b

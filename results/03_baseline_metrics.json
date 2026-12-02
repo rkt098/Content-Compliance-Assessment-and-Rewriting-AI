@@ -1,0 +1,331 @@
+{
+  "notebook": "03_compliance_assessment_baseline.ipynb",
+  "created_at": "2026-11-27T16:54:15",
+  "model_type": "Classical machine-learning baseline (NOT a Generative AI model)",
+  "task": "3-class compliance assessment of social media posts (HateXplain, research mapping)",
+  "label_mapping": {
+    "normal": "Compliant",
+    "offensive": "Needs Review",
+    "hatespeech": "Non-compliant"
+  },
+  "label_mapping_note": "Research mapping defined by this project; HateXplain does not define platform-policy labels and the categories do not represent any platform's official policy.",
+  "class_names": [
+    "Compliant",
+    "Needs Review",
+    "Non-compliant"
+  ],
+  "data_files": {
+    "train": "data\\processed\\train.csv",
+    "val": "data\\processed\\val.csv",
+    "test": "data\\processed\\test.csv"
+  },
+  "dataset_sizes": {
+    "train": 15344,
+    "val": 1921,
+    "test": 1920
+  },
+  "class_distribution": {
+    "train": {
+      "Compliant": 6229,
+      "Needs Review": 4372,
+      "Non-compliant": 4743
+    },
+    "val": {
+      "Compliant": 780,
+      "Needs Review": 548,
+      "Non-compliant": 593
+    },
+    "test": {
+      "Compliant": 779,
+      "Needs Review": 547,
+      "Non-compliant": 594
+    }
+  },
+  "random_seed": 42,
+  "package_versions": {
+    "python": "3.10.6",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.9"
+  },
+  "model_configuration": {
+    "pipeline": "TfidfVectorizer -> LogisticRegression",
+    "tfidf": {
+      "lowercase": true,
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 50000,
+      "min_df": 2,
+      "sublinear_tf": true
+    },
+    "logistic_regression": {
+      "C": 1.0,
+      "max_iter": 2000,
+      "solver": "lbfgs",
+      "random_state": 42
+    },
+    "candidates_compared_on_validation": {
+      "TF-IDF + LR (standard)": {
+        "class_weight": null
+      },
+      "TF-IDF + LR (class-balanced)": {
+        "class_weight": "balanced"
+      }
+    },
+    "selected_model": "TF-IDF + LR (class-balanced)",
+    "selection_metric": "validation macro F1",
+    "vocabulary_size": 43685,
+    "trained_on": "train split only (not retrained on validation or test)"
+  },
+  "dummy_baseline": {
+    "strategy": "most_frequent",
+    "predicted_class": "Compliant"
+  },
+  "validation_metrics": {
+    "DummyClassifier (most frequent)": {
+      "accuracy": 0.4060385216033316,
+      "macro_precision": 0.1353461738677772,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.19252128841169935,
+      "weighted_f1": 0.23451317797156507,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.4060385216033316,
+          "recall": 1.0,
+          "f1": 0.5775638652350981,
+          "support": 780
+        },
+        "Needs Review": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 548
+        },
+        "Non-compliant": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 593
+        }
+      }
+    },
+    "TF-IDF + LR (standard)": {
+      "accuracy": 0.6449765747006767,
+      "macro_precision": 0.6390884415975014,
+      "macro_recall": 0.6249472051973252,
+      "macro_f1": 0.6252057357483757,
+      "weighted_f1": 0.6359053930182864,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.6319082377476538,
+          "recall": 0.7769230769230769,
+          "f1": 0.6969522714203565,
+          "support": 780
+        },
+        "Needs Review": {
+          "precision": 0.5569620253164557,
+          "recall": 0.40145985401459855,
+          "f1": 0.46659597030752914,
+          "support": 548
+        },
+        "Non-compliant": {
+          "precision": 0.7283950617283951,
+          "recall": 0.6964586846543002,
+          "f1": 0.7120689655172414,
+          "support": 593
+        }
+      }
+    },
+    "TF-IDF + LR (class-balanced)": {
+      "accuracy": 0.642373763664758,
+      "macro_precision": 0.6347643696127937,
+      "macro_recall": 0.6339315902658303,
+      "macro_f1": 0.6343027858887909,
+      "weighted_f1": 0.6419158180131705,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.6758793969849246,
+          "recall": 0.6897435897435897,
+          "f1": 0.682741116751269,
+          "support": 780
+        },
+        "Needs Review": {
+          "precision": 0.515828677839851,
+          "recall": 0.5054744525547445,
+          "f1": 0.5105990783410138,
+          "support": 548
+        },
+        "Non-compliant": {
+          "precision": 0.7125850340136054,
+          "recall": 0.7065767284991569,
+          "f1": 0.7095681625740897,
+          "support": 593
+        }
+      }
+    }
+  },
+  "test_metrics": {
+    "model": "TF-IDF + LR (class-balanced)",
+    "n_test_posts": 1920,
+    "accuracy": 0.6645833333333333,
+    "macro_precision": 0.6533605283605284,
+    "macro_recall": 0.6544974542841305,
+    "macro_f1": 0.6537275272828317,
+    "weighted_f1": 0.662948813059231,
+    "per_class": {
+      "Compliant": {
+        "precision": 0.7083333333333334,
+        "recall": 0.7201540436456996,
+        "f1": 0.7141947803946531,
+        "support": 779
+      },
+      "Needs Review": {
+        "precision": 0.5299806576402321,
+        "recall": 0.5009140767824497,
+        "f1": 0.5150375939849624,
+        "support": 547
+      },
+      "Non-compliant": {
+        "precision": 0.7217675941080196,
+        "recall": 0.7424242424242424,
+        "f1": 0.7319502074688796,
+        "support": 594
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Compliant",
+        "Needs Review",
+        "Non-compliant"
+      ],
+      "rows_actual_cols_predicted": [
+        [
+          561,
+          148,
+          70
+        ],
+        [
+          173,
+          274,
+          100
+        ],
+        [
+          58,
+          95,
+          441
+        ]
+      ]
+    }
+  },
+  "platform_metrics_test": {
+    "gab": {
+      "n_test_posts": 1034,
+      "class_counts": {
+        "Compliant": 215,
+        "Needs Review": 304,
+        "Non-compliant": 515
+      },
+      "accuracy": 0.6373307543520309,
+      "macro_f1": 0.5899039853325281,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.48148148148148145,
+          "recall": 0.5441860465116279,
+          "f1": 0.5109170305676856,
+          "support": 215
+        },
+        "Needs Review": {
+          "precision": 0.5271317829457365,
+          "recall": 0.4473684210526316,
+          "f1": 0.48398576512455516,
+          "support": 304
+        },
+        "Non-compliant": {
+          "precision": 0.7617260787992496,
+          "recall": 0.7883495145631068,
+          "f1": 0.7748091603053435,
+          "support": 515
+        }
+      },
+      "reliable_sample_size": true
+    },
+    "twitter": {
+      "n_test_posts": 883,
+      "class_counts": {
+        "Compliant": 563,
+        "Needs Review": 242,
+        "Non-compliant": 78
+      },
+      "accuracy": 0.695356738391846,
+      "macro_f1": 0.5947298084647175,
+      "per_class": {
+        "Compliant": {
+          "precision": 0.8083941605839416,
+          "recall": 0.7868561278863233,
+          "f1": 0.7974797479747975,
+          "support": 563
+        },
+        "Needs Review": {
+          "precision": 0.5310077519379846,
+          "recall": 0.5661157024793388,
+          "f1": 0.548,
+          "support": 242
+        },
+        "Non-compliant": {
+          "precision": 0.44155844155844154,
+          "recall": 0.4358974358974359,
+          "f1": 0.43870967741935485,
+          "support": 78
+        }
+      },
+      "reliable_sample_size": true
+    },
+    "unknown": {
+      "n_test_posts": 3,
+      "class_counts": {
+        "Compliant": 1,
+        "Needs Review": 1,
+        "Non-compliant": 1
+      },
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": null,
+      "reliable_sample_size": false
+    }
+  },
+  "platform_min_posts_for_per_class": 100,
+  "error_analysis": {
+    "file": "results\\baseline_error_analysis.csv",
+    "n_errors": 644,
+    "error_types": {
+      "Needs Review -> Compliant": 173,
+      "Compliant -> Needs Review": 148,
+      "Needs Review -> Non-compliant": 100,
+      "Non-compliant -> Needs Review": 95,
+      "Compliant -> Non-compliant": 70,
+      "Non-compliant -> Compliant": 58
+    },
+    "mean_confidence_correct": 0.6355942401754013,
+    "mean_confidence_wrong": 0.5289963267955461
+  },
+  "methodological_limitations": [
+    "Classical bag-of-words baseline: it sees which words and word pairs appear, not their meaning, context, sarcasm or intent.",
+    "The compliance categories are a research mapping from HateXplain labels, not real platform policies.",
+    "Labels come from majority votes of 3 crowd annotators; about half the posts had only 2-of-3 agreement (Notebook 01), so some labels are themselves uncertain.",
+    "Only two configurations were compared (standard vs class-balanced); no wider hyperparameter search.",
+    "Single official split and a single fitted model; no confidence intervals or repeated runs.",
+    "The 'unknown' platform group in the test set is far too small for reliable platform results, and platform differences may reflect different class mixes rather than platform effects.",
+    "Results are specific to HateXplain (English posts from Twitter and Gab) and may not generalise."
+  ],
+  "figures": [
+    "results\\figures\\01_class_distribution.png",
+    "results\\figures\\02_validation_model_comparison.png",
+    "results\\figures\\03_test_confusion_matrix.png",
+    "results\\figures\\04_test_per_class_f1.png"
+  ]
+}

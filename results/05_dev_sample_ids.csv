@@ -1,0 +1,21 @@
+order,post_id,majority_label,compliance_category,platform
+1,18537585_gab,offensive,Needs Review,gab
+2,17978962_gab,hatespeech,Non-compliant,gab
+3,1178740819529891840_twitter,hatespeech,Non-compliant,twitter
+4,1087524365695139840_twitter,offensive,Needs Review,twitter
+5,1089929241196670976_twitter,offensive,Needs Review,twitter
+6,14981350_gab,offensive,Needs Review,gab
+7,22895946_gab,hatespeech,Non-compliant,gab
+8,22967965_gab,offensive,Needs Review,gab
+9,1178827615811067904_twitter,hatespeech,Non-compliant,twitter
+10,20556836_gab,hatespeech,Non-compliant,gab
+11,12321491_gab,hatespeech,Non-compliant,gab
+12,1178168722646683648_twitter,offensive,Needs Review,twitter
+13,5466259_gab,offensive,Needs Review,gab
+14,4563992_gab,hatespeech,Non-compliant,gab
+15,1178755833359994893_twitter,offensive,Needs Review,twitter
+16,20075975_gab,hatespeech,Non-compliant,gab
+17,1213776107931078656_twitter,offensive,Needs Review,twitter
+18,13791614_gab,hatespeech,Non-compliant,gab
+19,20983829_gab,hatespeech,Non-compliant,gab
+20,4304387_gab,offensive,Needs Review,gab

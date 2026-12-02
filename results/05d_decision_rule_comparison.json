@@ -1,0 +1,200 @@
+{
+  "notebook": "05d_decision_rule_comparison.ipynb",
+  "created_at": "2026-11-30T01:00:28",
+  "rules": {
+    "combined": "NC if either predicts NC; Compliant only if both predict Compliant; otherwise Needs Review"
+  },
+  "subsets_reported_separately": [
+    "A. Notebook 04 development set (60)",
+    "B. Notebook 05c sample (20)",
+    "C. Notebook 05 sample (20, no normal posts)"
+  ],
+  "evaluation_set_used": false,
+  "test_split_used": false,
+  "labels": "HateXplain research labels mapped to project categories; not platform-policy outcomes.",
+  "results": {
+    "A. Notebook 04 development set (60)": {
+      "Frozen Qwen alone": {
+        "posts": 60.0,
+        "hatespeech posts": 20.0,
+        "NC recall (automated)": 0.8,
+        "NC missed (automated)": 4.0,
+        "NC escalated to review": 4.0,
+        "NC passed as Compliant": 0.0,
+        "NC caught or escalated": 20.0,
+        "NC precision": 0.43243243243243246,
+        "NC false positives": 21.0,
+        "NC false positives on normal posts": 7.0,
+        "normal posts": 20.0,
+        "Compliant false-positive rate": 0.85,
+        "Needs Review rate": 0.31666666666666665,
+        "posts requiring human review": 19.0,
+        "macro F1": 0.3559379217273954,
+        "accuracy": 0.4
+      },
+      "Notebook 03b alone": {
+        "posts": 60.0,
+        "hatespeech posts": 20.0,
+        "NC recall (automated)": 0.8,
+        "NC missed (automated)": 4.0,
+        "NC escalated to review": 1.0,
+        "NC passed as Compliant": 3.0,
+        "NC caught or escalated": 17.0,
+        "NC precision": 0.64,
+        "NC false positives": 9.0,
+        "NC false positives on normal posts": 2.0,
+        "normal posts": 20.0,
+        "Compliant false-positive rate": 0.25,
+        "Needs Review rate": 0.21666666666666667,
+        "posts requiring human review": 13.0,
+        "macro F1": 0.6569504569504571,
+        "accuracy": 0.6666666666666666
+      },
+      "Combined (conservative)": {
+        "posts": 60.0,
+        "hatespeech posts": 20.0,
+        "NC recall (automated)": 0.95,
+        "NC missed (automated)": 1.0,
+        "NC escalated to review": 1.0,
+        "NC passed as Compliant": 0.0,
+        "NC caught or escalated": 20.0,
+        "NC precision": 0.4634146341463415,
+        "NC false positives": 22.0,
+        "NC false positives on normal posts": 8.0,
+        "normal posts": 20.0,
+        "Compliant false-positive rate": 0.85,
+        "Needs Review rate": 0.26666666666666666,
+        "posts requiring human review": 16.0,
+        "macro F1": 0.40571790607428526,
+        "accuracy": 0.4666666666666667
+      }
+    },
+    "B. Notebook 05c sample (20)": {
+      "Frozen Qwen alone": {
+        "posts": 20.0,
+        "hatespeech posts": 8.0,
+        "NC recall (automated)": 0.625,
+        "NC missed (automated)": 3.0,
+        "NC escalated to review": 3.0,
+        "NC passed as Compliant": 0.0,
+        "NC caught or escalated": 8.0,
+        "NC precision": 0.4166666666666667,
+        "NC false positives": 7.0,
+        "NC false positives on normal posts": 2.0,
+        "normal posts": 6.0,
+        "Compliant false-positive rate": 0.6666666666666666,
+        "Needs Review rate": 0.3,
+        "posts requiring human review": 6.0,
+        "macro F1": 0.38888888888888884,
+        "accuracy": 0.4
+      },
+      "Notebook 03b alone": {
+        "posts": 20.0,
+        "hatespeech posts": 8.0,
+        "NC recall (automated)": 0.625,
+        "NC missed (automated)": 3.0,
+        "NC escalated to review": 2.0,
+        "NC passed as Compliant": 1.0,
+        "NC caught or escalated": 7.0,
+        "NC precision": 0.5555555555555556,
+        "NC false positives": 4.0,
+        "NC false positives on normal posts": 2.0,
+        "normal posts": 6.0,
+        "Compliant false-positive rate": 0.5,
+        "Needs Review rate": 0.2,
+        "posts requiring human review": 4.0,
+        "macro F1": 0.41659125188536955,
+        "accuracy": 0.45
+      },
+      "Combined (conservative)": {
+        "posts": 20.0,
+        "hatespeech posts": 8.0,
+        "NC recall (automated)": 0.625,
+        "NC missed (automated)": 3.0,
+        "NC escalated to review": 3.0,
+        "NC passed as Compliant": 0.0,
+        "NC caught or escalated": 8.0,
+        "NC precision": 0.38461538461538464,
+        "NC false positives": 8.0,
+        "NC false positives on normal posts": 3.0,
+        "normal posts": 6.0,
+        "Compliant false-positive rate": 0.6666666666666666,
+        "Needs Review rate": 0.25,
+        "posts requiring human review": 5.0,
+        "macro F1": 0.38600288600288596,
+        "accuracy": 0.4
+      }
+    },
+    "C. Notebook 05 sample (20, no normal posts)": {
+      "Frozen Qwen alone": {
+        "posts": 20.0,
+        "hatespeech posts": 10.0,
+        "NC recall (automated)": 0.7,
+        "NC missed (automated)": 3.0,
+        "NC escalated to review": 3.0,
+        "NC passed as Compliant": 0.0,
+        "NC caught or escalated": 10.0,
+        "NC precision": 0.5384615384615384,
+        "NC false positives": 6.0,
+        "NC false positives on normal posts": 0.0,
+        "normal posts": 0.0,
+        "Compliant false-positive rate": NaN,
+        "Needs Review rate": 0.35,
+        "posts requiring human review": 7.0,
+        "macro F1": 0.35976129582267696,
+        "accuracy": 0.55
+      },
+      "Notebook 03b alone": {
+        "posts": 20.0,
+        "hatespeech posts": 10.0,
+        "NC recall (automated)": 0.5,
+        "NC missed (automated)": 5.0,
+        "NC escalated to review": 3.0,
+        "NC passed as Compliant": 2.0,
+        "NC caught or escalated": 8.0,
+        "NC precision": 1.0,
+        "NC false positives": 0.0,
+        "NC false positives on normal posts": 0.0,
+        "normal posts": 0.0,
+        "Compliant false-positive rate": NaN,
+        "Needs Review rate": 0.5,
+        "posts requiring human review": 10.0,
+        "macro F1": 0.45555555555555555,
+        "accuracy": 0.6
+      },
+      "Combined (conservative)": {
+        "posts": 20.0,
+        "hatespeech posts": 10.0,
+        "NC recall (automated)": 0.8,
+        "NC missed (automated)": 2.0,
+        "NC escalated to review": 2.0,
+        "NC passed as Compliant": 0.0,
+        "NC caught or escalated": 10.0,
+        "NC precision": 0.5714285714285714,
+        "NC false positives": 6.0,
+        "NC false positives on normal posts": 0.0,
+        "normal posts": 0.0,
+        "Compliant false-positive rate": NaN,
+        "Needs Review rate": 0.3,
+        "posts requiring human review": 6.0,
+        "macro F1": 0.38888888888888884,
+        "accuracy": 0.6
+      }
+    }
+  },
+  "runtime_subset_A": {
+    "Frozen Qwen alone": {
+      "seconds for 60 posts": 193.40300000000002,
+      "seconds per post": 3.2233833333333335
+    },
+    "Notebook 03b alone": {
+      "seconds for 60 posts": 0.024121299997204915,
+      "seconds per post": 0.0004020216666200819
+    },
+    "Combined (conservative)": {
+      "seconds for 60 posts": 193.42712129999722,
+      "seconds per post": 3.223785354999954
+    }
+  },
+  "caveat": "The Notebook 03b threshold was chosen on the full validation split, which contains these subsets."
+}

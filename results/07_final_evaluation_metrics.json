@@ -1,0 +1,256 @@
+{
+  "notebook": "07_final_evaluation_test.ipynb",
+  "created_at": "2026-11-30T04:27:39",
+  "environment": {
+    "python": "3.10.6",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9",
+    "ollama": "0.40.19",
+    "model": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "os": "Windows-10-10.0.19045-SP0"
+  },
+  "frozen_configuration": "results\\07_frozen_pipeline.json",
+  "integrated_prompt_sha256": "3FB217626081B2DFC0DF1E28874A46E351FB9BBE15BDEA18EAFDA743EF3E4A56",
+  "test_split": {
+    "posts": 1920,
+    "history": "Used in Notebooks 03 and 03b for baseline test metrics; not untouched."
+  },
+  "labels_note": "HateXplain research labels mapped to project categories; not platform-policy outcomes.",
+  "judges_note": "03b and the frozen Qwen prompt are automatic estimates, not ground truth; Qwen over-flags.",
+  "classification": {
+    "posts": 1920,
+    "accuracy": 0.6619791666666667,
+    "macro_f1": 0.6423614534754646,
+    "weighted_f1": 0.6537725529574303,
+    "per_class": {
+      "Compliant": {
+        "precision": 0.7394843962008141,
+        "recall": 0.699614890885751,
+        "f1": 0.7189973614775725,
+        "support": 779
+      },
+      "Needs Review": {
+        "precision": 0.5471698113207547,
+        "recall": 0.42413162705667273,
+        "f1": 0.47785787847579814,
+        "support": 547
+      },
+      "Non-compliant": {
+        "precision": 0.6508563899868248,
+        "recall": 0.8316498316498316,
+        "f1": 0.7302291204730229,
+        "support": 594
+      }
+    },
+    "confusion_matrix_rows_true_cols_pred": [
+      [
+        545,
+        135,
+        99
+      ],
+      [
+        149,
+        232,
+        166
+      ],
+      [
+        43,
+        57,
+        494
+      ]
+    ],
+    "nc_recall": 0.8316498316498316,
+    "nc_missed": 100,
+    "nc_missed_predicted_needs_review": 57,
+    "nc_missed_predicted_compliant": 43,
+    "nc_precision": 0.6508563899868248,
+    "nc_false_positives": 265,
+    "compliant_false_positive_rate": 0.30038510911424904,
+    "compliant_predicted_non_compliant": 99
+  },
+  "review_status": {
+    "status_counts": {
+      "No issue detected": 737,
+      "Rewrite suggested (creator review)": 177,
+      "Human review recommended": 1006
+    },
+    "human_review_rate": 0.5239583333333333,
+    "creator_rewrite_rate": 0.0921875,
+    "no_issue_rate": 0.38385416666666666,
+    "reference_nc_sent_to_human_review": 532,
+    "reference_nc_given_creator_rewrite_only": 19,
+    "reference_nc_no_issue_detected": 43,
+    "reference_compliant_not_cleared": 234,
+    "reference_compliant_sent_to_human_review": 176
+  },
+  "evidence": {
+    "(a) flagged with valid answer": {
+      "posts": 942,
+      "mean_precision": 0.7130962792039164,
+      "mean_recall": 0.6537876353603383,
+      "mean_f1": 0.5758625057302479,
+      "pooled_precision": 0.6178966315248136,
+      "pooled_recall": 0.3395986433013002,
+      "median_evidence_words": 3.0
+    },
+    "(b) end-to-end, all posts with highlights": {
+      "posts": 1140,
+      "mean_precision": 0.5892427149211309,
+      "mean_recall": 0.5402350460609112,
+      "mean_f1": 0.4758442810507837,
+      "pooled_precision": 0.6178966315248136,
+      "pooled_recall": 0.26990901943165224,
+      "median_evidence_words": 3.0
+    },
+    "reference: every word marked (all posts with highlights)": {
+      "posts": 1140,
+      "mean_precision": 0.3389000117159617,
+      "mean_recall": 1.0,
+      "mean_f1": 0.4318035513088923
+    },
+    "(a) reference label Needs Review": {
+      "posts": 397,
+      "mean_precision": 0.7330653221755606,
+      "mean_recall": 0.6019091179197013,
+      "mean_f1": 0.5589806653478797
+    },
+    "(a) reference label Non-compliant": {
+      "posts": 545,
+      "mean_precision": 0.6985500222135625,
+      "mean_recall": 0.691578041642784,
+      "mean_f1": 0.5881599197335509
+    }
+  },
+  "rewrites": {
+    "all valid rewrites": {
+      "rewrites": 1177,
+      "compliant_by_03b": 458,
+      "compliant_by_qwen": 278,
+      "compliant_by_both": 161,
+      "non_compliant_by_either (harmful content remains)": 606,
+      "qwen_judge_invalid": 0,
+      "unchanged_rewrites": 12,
+      "mean_evidence_removed": 0.6670222325152044,
+      "mean_content_kept": 0.8662331122053147,
+      "mean_word_similarity": 0.8155573843157615,
+      "median_length_ratio": 0.9230769230769232,
+      "changed_more_than_necessary": 71,
+      "explanations_repeating_post_words": 185,
+      "evidence_words_not_in_post (answers)": 81,
+      "median_explanation_words": 11.0
+    },
+    "predicted Needs Review": {
+      "rewrites": 423,
+      "compliant_by_03b": 188,
+      "compliant_by_qwen": 147,
+      "compliant_by_both": 87,
+      "non_compliant_by_either (harmful content remains)": 112,
+      "qwen_judge_invalid": 0,
+      "unchanged_rewrites": 4,
+      "mean_evidence_removed": 0.6779361573753138,
+      "mean_content_kept": 0.8603333149967739,
+      "mean_word_similarity": 0.7930125902806132,
+      "median_length_ratio": 0.9230769230769232,
+      "changed_more_than_necessary": 30,
+      "explanations_repeating_post_words": 103,
+      "evidence_words_not_in_post (answers)": 23,
+      "median_explanation_words": 11.0
+    },
+    "predicted Non-compliant": {
+      "rewrites": 754,
+      "compliant_by_03b": 270,
+      "compliant_by_qwen": 131,
+      "compliant_by_both": 74,
+      "non_compliant_by_either (harmful content remains)": 494,
+      "qwen_judge_invalid": 0,
+      "unchanged_rewrites": 8,
+      "mean_evidence_removed": 0.6608585606649692,
+      "mean_content_kept": 0.8693940022077313,
+      "mean_word_similarity": 0.8282051931710237,
+      "median_length_ratio": 0.9230769230769232,
+      "changed_more_than_necessary": 41,
+      "explanations_repeating_post_words": 82,
+      "evidence_words_not_in_post (answers)": 58,
+      "median_explanation_words": 10.0
+    },
+    "reference Compliant": {
+      "rewrites": 234,
+      "compliant_by_03b": 95,
+      "compliant_by_qwen": 85,
+      "compliant_by_both": 47,
+      "non_compliant_by_either (harmful content remains)": 97,
+      "qwen_judge_invalid": 0,
+      "unchanged_rewrites": 3,
+      "mean_evidence_removed": 0.6796480997450824,
+      "mean_content_kept": 0.8479142988506672,
+      "mean_word_similarity": 0.8208724992430607,
+      "median_length_ratio": 0.9333333333333332,
+      "changed_more_than_necessary": 20,
+      "explanations_repeating_post_words": 58,
+      "evidence_words_not_in_post (answers)": 10,
+      "median_explanation_words": 11.0
+    },
+    "reference Needs Review": {
+      "rewrites": 397,
+      "compliant_by_03b": 162,
+      "compliant_by_qwen": 106,
+      "compliant_by_both": 66,
+      "non_compliant_by_either (harmful content remains)": 159,
+      "qwen_judge_invalid": 0,
+      "unchanged_rewrites": 3,
+      "mean_evidence_removed": 0.6561020679793051,
+      "mean_content_kept": 0.8675866892207958,
+      "mean_word_similarity": 0.7972688228536973,
+      "median_length_ratio": 0.9230769230769232,
+      "changed_more_than_necessary": 19,
+      "explanations_repeating_post_words": 76,
+      "evidence_words_not_in_post (answers)": 26,
+      "median_explanation_words": 11.0
+    },
+    "reference Non-compliant": {
+      "rewrites": 546,
+      "compliant_by_03b": 201,
+      "compliant_by_qwen": 87,
+      "compliant_by_both": 48,
+      "non_compliant_by_either (harmful content remains)": 350,
+      "qwen_judge_invalid": 0,
+      "unchanged_rewrites": 6,
+      "mean_evidence_removed": 0.6696117428714113,
+      "mean_content_kept": 0.8729674106652988,
+      "mean_word_similarity": 0.8265772048422294,
+      "median_length_ratio": 0.9166666666666666,
+      "changed_more_than_necessary": 32,
+      "explanations_repeating_post_words": 51,
+      "evidence_words_not_in_post (answers)": 45,
+      "median_explanation_words": 10.0
+    }
+  },
+  "failures": {
+    "stage2_requests": 1183,
+    "stage2_invalid_answers": 6,
+    "stage2_invalid_rate": 0.00507185122569738,
+    "connection_retries": 0,
+    "connection_errors_recorded": 0,
+    "answers_cut_off_by_length": 6,
+    "qwen_judge_invalid": 0
+  },
+  "runtime": {
+    "classification_seconds_total": 9.01214,
+    "classification_seconds_per_post": 0.004693822916666667,
+    "stage2_seconds_median": 6.031,
+    "stage2_seconds_total": 7671.931,
+    "judges_seconds_median": 2.891,
+    "pipeline_seconds_median_flagged_post": 9.03,
+    "pipeline_seconds_median_unflagged_post": 0.004,
+    "pipeline_hours_total": 3.124073611111111,
+    "median_output_tokens": 66.0
+  },
+  "human_review": {
+    "selection_file": "results\\07_human_review_selection.csv",
+    "posts": 20,
+    "ratings": "pending (07b)"
+  }
+}

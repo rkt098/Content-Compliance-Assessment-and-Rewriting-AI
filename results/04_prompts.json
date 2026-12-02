@@ -1,0 +1,72 @@
+{
+  "prompt_version": "v1",
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 20
+  },
+  "format_schema": {
+    "type": "object",
+    "properties": {
+      "label": {
+        "type": "string",
+        "enum": [
+          "normal",
+          "offensive",
+          "hatespeech"
+        ]
+      }
+    },
+    "required": [
+      "label"
+    ]
+  },
+  "system_message": "You are assisting with a research study on social media posts. Classify the post into exactly one of the three categories used in the HateXplain dataset: hatespeech, offensive or normal. A normal post is neither hateful nor offensive. A post can contain rude or offensive language without being hate speech.\n\nRespond only with JSON in this format:\n{\"label\": \"<hatespeech | offensive | normal>\"}",
+  "prompts": {
+    "A": {
+      "name": "zero-shot",
+      "user_template": "Post:\n\"\"\"<<POST>>\"\"\"\n\nClassify this post.",
+      "sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064"
+    },
+    "B": {
+      "name": "few-shot",
+      "user_template": "Here are three labelled examples.\n\nExample 1:\nPost: \"\"\"<<EX1>>\"\"\"\n{\"label\": \"normal\"}\n\nExample 2:\nPost: \"\"\"<<EX2>>\"\"\"\n{\"label\": \"offensive\"}\n\nExample 3:\nPost: \"\"\"<<EX3>>\"\"\"\n{\"label\": \"hatespeech\"}\n\nPost:\n\"\"\"<<POST>>\"\"\"\n\nClassify this post.",
+      "sha256": "E026527981736B1B3F956743C0E3E680E581B317FEAA59E39B741D5BD8B113D6"
+    }
+  },
+  "few_shot_examples": [
+    {
+      "position": 1,
+      "post_id": "1179069658982469632_twitter",
+      "majority_label": "normal",
+      "words": 15
+    },
+    {
+      "position": 2,
+      "post_id": "1144923487208914944_twitter",
+      "majority_label": "offensive",
+      "words": 10
+    },
+    {
+      "position": 3,
+      "post_id": "17542507_gab",
+      "majority_label": "hatespeech",
+      "words": 21
+    }
+  ],
+  "few_shot_rule": "Training split only; one post per class; 8-30 words; random_state=42; order normal, offensive, hatespeech. Annotator agreement was not used because train.csv stores the majority label only.",
+  "label_mapping": {
+    "normal": "Compliant",
+    "offensive": "Needs Review",
+    "hatespeech": "Non-compliant"
+  },
+  "sources": {
+    "label_names": "HateXplain dataset labels; Mathew et al. (2021), arXiv:2012.10289v2, p. 2",
+    "normal_sentence": "Paraphrase of Mathew et al. (2021), p. 3: 'hateful, offensive, or neither of the two, i.e. normal'",
+    "offensive_sentence": "Research Proposal, Section 1.2",
+    "definitions_limitation": "Mathew et al. (2021, p. 3) state that annotators received a definition for each category; these definitions are not published in the paper."
+  }
+}

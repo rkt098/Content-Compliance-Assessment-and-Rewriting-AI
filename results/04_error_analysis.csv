@@ -1,0 +1,301 @@
+post_id,true_label,platform,qwen_raw_answer,qwen_predicted,nb03_predicted,nb03b_predicted,qwen_correct,nb03_correct,nb03b_correct
+13518887_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,True,False,False
+21153490_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+15553301_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,True,False,True
+1095440443729416193_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+1178663631849836546_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+17090649_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1179086450115186689_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,True,False,True
+1176677023495802882_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+1178011413417201664_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1086843394993909760_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+15623520_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,False,False,False
+18699383_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+1105433406232498176_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1126729166915661824_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+12856590_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+4120088_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1206702246471163904_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,True,False,False
+19756575_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+24399964_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,True,False,False
+1080341574754754561_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,True,False,True
+1178876346635829250_twitter,Non-compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+10880851_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+15543149_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+14403681_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1179052028385021953_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Needs Review,Needs Review,True,False,False
+1245913104283656193_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+13359217_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+22580419_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178183797461811200_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+4972974_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1179057153308413954_twitter,Non-compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,False,False
+23408683_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+16524662_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+16951792_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,True,False,False
+15920541_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+6348347_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+22141708_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+12071681_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+19170993_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1187989405342076931_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Compliant,False,False,True
+19385378_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+4812404_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Needs Review,False,True,False
+1092595300185849856_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1218257935672852480_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1177462206302048257_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+13795054_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,True,False,False
+19734849_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+15284640_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,True,False,False
+1178867414856953856_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+22105164_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,False,False
+19658982_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1185284570075336706_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+1178662228117131264_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+16362795_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+1165437874247995392_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1179077523277107200_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1142816864495644673_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+22505786_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1114704091467399168_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Compliant,False,False,True
+22782267_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+15473876_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1169564876425089025_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,False,False,False
+12821267_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+26816150_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,False,False
+12860828_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,True,False,False
+19372617_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+22550417_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,False,False,False
+12112747_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+22367412_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1963795_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+9329272_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,False,False
+8172349_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,True,False,True
+1113068490741604352_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+19271086_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+17887382_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+20501516_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,True,False,False
+1076231063750422528_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1178149488445161473_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+19456654_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+18485261_gab,Compliant,gab,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+9238919_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+18779015_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+1103744752724324353_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1265704619751034881_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+1179074942177955840_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,False,False,False
+20312441_gab,Compliant,gab,"{""label"": ""normal""}",Compliant,Needs Review,Needs Review,True,False,False
+15220522_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+6631582_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178825113115848706_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+23975159_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+11630832_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1118090272213295105_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,False,False
+9215358_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Non-compliant,True,False,False
+25345049_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+11264427_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+17963658_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+16446025_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,False,False,False
+24474924_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+11342145_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+1178626327307522048_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+15512693_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+11927880_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+22397098_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,True,False,True
+1225777827829567490_twitter,Needs Review,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,False,False,False
+1139256328218656768_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1213999261685186561_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Compliant,False,False,True
+18994565_gab,Compliant,gab,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+22967211_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+26597980_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1144338063071547394_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+1263307361105707008_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,False,False
+2452510_gab,Compliant,gab,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+14519168_gab,Needs Review,gab,"{""label"": ""normal""}",Compliant,Needs Review,Non-compliant,False,True,False
+13757529_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+3423337_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+10912372_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,False,False
+1178774307784347650_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1179056023627325441_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+14995491_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1094980001110388737_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+26289462_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178774802200485893_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1179076600261943301_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1105580315903492096_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+21155879_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+1179016150547611650_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+19831042_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+15729814_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178542683226288128_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+1181424799488385025_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1162378720855957504_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,False,False
+1096882403161841664_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+1178039605427200001_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Needs Review,Compliant,True,False,True
+1207668437973192706_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+1178819413287546884_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+1178807498234568704_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1178917247626203136_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+22286917_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178340996955947008_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+1178302419547107329_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+1117057575831441408_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+15915973_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+20027500_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+1187124720208093184_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+1178768354154139648_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+24235839_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,False,False
+15275591_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Compliant,False,False,True
+9872639_gab,Compliant,gab,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+13922516_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,True,False,True
+1178928694364127232_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+15735135_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+15102186_gab,Needs Review,gab,"{""label"": ""normal""}",Compliant,Needs Review,Needs Review,False,True,True
+1165445893736292352_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+18481914_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+11775865_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Compliant,True,True,False
+1178728780937998337_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Needs Review,True,False,False
+15339297_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1179080179236458496_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Compliant,False,False,True
+1178978128762421250_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+1480557_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Non-compliant,False,False,True
+1178822293906059265_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+25056558_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Needs Review,False,False,False
+9723726_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+1215273332171395072_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1179093757947453440_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Compliant,True,True,False
+1177308686190092289_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Needs Review,Needs Review,True,False,False
+19685850_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+13225377_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+1082440781149949953_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+15356923_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1179070717905768448_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1179045436482637831_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+1155731801551192064_twitter,Needs Review,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,False,False,False
+12603315_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+15784731_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+6367052_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,True,False,True
+1178796840298242048_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1256922346956435459_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,True,False,False
+1169450361809248256_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+1178901621130043393_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Non-compliant,True,True,False
+12705077_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Needs Review,True,False,False
+1179103699085471744_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+20651393_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1109854013883932677_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+12567582_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Non-compliant,True,False,False
+1107504821995782144_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+15324025_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1095647358040313856_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+1262556728660459521_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+18636894_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Non-compliant,True,True,False
+1143188400138330113_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1179084769096691713_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1087226846922657792_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+1178739139006619650_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,False,True,False
+1178729778825846785_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+17112256_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+1178651156849012739_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1092101046820687872_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+24503426_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178371448001454080_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,False,False,False
+21376818_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1179093572156628994_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1177986186989715457_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+25044230_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+19739987_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+22206778_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+3815851_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+7140976_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+12152030_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,True,False,True
+1165473550989500416_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1123591882024607744_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Non-compliant,False,True,False
+1178898490509991938_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,False,False
+1105283954792230912_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1258363979602309122_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+14540216_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+24824526_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1096886249330229250_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Needs Review,False,False,True
+1121889581803159555_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1178956701233483778_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1179074027920474112_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,False,True,False
+11754109_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+22152065_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+25079212_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1179086593694535681_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+25573178_gab,Compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+24235160_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1231790954002178048_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Compliant,True,False,False
+23263213_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+12040606_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+15390519_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+24469967_gab,Needs Review,gab,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+15353202_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,False,False
+13379446_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1122923955915038733_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+1162516285642739712_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+2677289_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1209761827657117696_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,False,False
+1125023867741847553_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Compliant,False,True,False
+1124390880188747776_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,False,False,False
+24183608_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178944726629617664_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+1179103275162976257_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,True,False,False
+1195064281814970371_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Needs Review,False,True,False
+13990600_gab,Needs Review,gab,"{""label"": ""normal""}",Compliant,Needs Review,Needs Review,False,True,True
+1179383830186213379_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Compliant,False,False,True
+1178429473156415494_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1089938921633378304_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,False,True,False
+1255056716334587904_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1260073770837893121_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Needs Review,True,False,True
+1178625998956498944_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+1234326469490376704_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Needs Review,True,True,True
+1188237309671596033_twitter,Needs Review,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+1209619837892382722_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Needs Review,Compliant,True,True,False
+1179104710613012480_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+20209541_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+23267605_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,True,True
+14574518_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+27011622_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+8038951_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+25463534_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1270047024612814855_twitter,Needs Review,twitter,"{""label"": ""normal""}",Compliant,Compliant,Needs Review,False,False,True
+1212095420974936064_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1093483561489817600_twitter,Non-compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,True,False,False
+16676286_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1121949459716292608_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Needs Review,False,False,False
+18457010_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1179088696009777154_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,False,True,False
+6702497_gab,Compliant,gab,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1178920247828582400_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+16850498_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178764626508562433_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1232417624958603265_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+21782811_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1179078468908269569_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+1179088882631139329_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+1144304210835660802_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+25427359_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+5486117_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+15978396_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+25934836_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Compliant,False,True,False
+18425642_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+17165004_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+17991028_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Non-compliant,True,False,True
+26600445_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178313930365685760_twitter,Compliant,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Compliant,False,True,True
+16750798_gab,Non-compliant,gab,"{""label"": ""offensive""}",Needs Review,Non-compliant,Non-compliant,False,True,True
+1165386145880055808_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+5997423_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True
+1178412599169486849_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Compliant,Compliant,True,True,True
+1178061934970703882_twitter,Compliant,twitter,"{""label"": ""normal""}",Compliant,Needs Review,Needs Review,True,False,False
+1084758654228881408_twitter,Needs Review,twitter,"{""label"": ""offensive""}",Needs Review,Compliant,Needs Review,True,False,True
+1178388740475166720_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,False,False,False
+9765414_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Non-compliant,False,True,False
+1179086326664060928_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+22949513_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,True,False,False
+1082567147136663552_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Needs Review,Needs Review,False,False,False
+4585845_gab,Non-compliant,gab,"{""label"": ""normal""}",Compliant,Compliant,Compliant,False,False,False
+1179072098477776897_twitter,Compliant,twitter,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,True,True
+9703469_gab,Needs Review,gab,"{""label"": ""hatespeech""}",Non-compliant,Compliant,Compliant,False,False,False
+22618732_gab,Non-compliant,gab,"{""label"": ""hatespeech""}",Non-compliant,Non-compliant,Non-compliant,True,True,True

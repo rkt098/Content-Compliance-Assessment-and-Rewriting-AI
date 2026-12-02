@@ -1,0 +1,234 @@
+{
+  "inputs_sha256": {
+    "data/processed/train.csv": "6B5E81D53B5B9AC81838FA6C370BC3CB48D90EDF4B14CF8C1A9429F9B54E8E21",
+    "data/processed/val.csv": "1DCDB39768B0D61BBA68C209D2347C1DDEDD9C57C8CD8123CB2FDC6D5A291716",
+    "data/processed/test.csv": "AE5BE4F92901DF8350257C46FB5F62ED97523EA4BC375A81C8313CD02C5A64F4",
+    "models/tfidf_logistic_regression_baseline.joblib": "658746A2F684A63C1C8784F24061C1E68C61FBD5492B2BA0F3BB96E370168E84",
+    "results/03_baseline_metrics.json": "DC96DE4F2D4AA3122675CF889F1B6F1FD1D825D15C48F2DFCBFA95FFB75DDF69"
+  },
+  "part_c": {
+    "confusion_matrix_matches_saved": true,
+    "confusion_matrix": [
+      [
+        561,
+        148,
+        70
+      ],
+      [
+        173,
+        274,
+        100
+      ],
+      [
+        58,
+        95,
+        441
+      ]
+    ],
+    "labels": [
+      "Compliant",
+      "Needs Review",
+      "Non-compliant"
+    ],
+    "per_class": {
+      "Compliant": {
+        "support": 779,
+        "correct": 561,
+        "incorrect": 218,
+        "precision": 0.7083,
+        "recall": 0.7202,
+        "f1": 0.7142
+      },
+      "Needs Review": {
+        "support": 547,
+        "correct": 274,
+        "incorrect": 273,
+        "precision": 0.53,
+        "recall": 0.5009,
+        "f1": 0.515
+      },
+      "Non-compliant": {
+        "support": 594,
+        "correct": 441,
+        "incorrect": 153,
+        "precision": 0.7218,
+        "recall": 0.7424,
+        "f1": 0.732
+      }
+    },
+    "mistakes_ranked": [
+      [
+        "Needs Review",
+        "Compliant",
+        173
+      ],
+      [
+        "Compliant",
+        "Needs Review",
+        148
+      ],
+      [
+        "Needs Review",
+        "Non-compliant",
+        100
+      ],
+      [
+        "Non-compliant",
+        "Needs Review",
+        95
+      ],
+      [
+        "Compliant",
+        "Non-compliant",
+        70
+      ],
+      [
+        "Non-compliant",
+        "Compliant",
+        58
+      ]
+    ]
+  },
+  "label_quality": {
+    "validation_selected_model": {
+      "posts_by_agreement": {
+        "2": 939,
+        "3": 982
+      },
+      "error_rate_by_agreement": {
+        "2": 0.4579,
+        "3": 0.2617
+      },
+      "errors": 687,
+      "errors_on_2of3_posts": 430,
+      "errors_where_prediction_matches_a_minority_annotator": 291,
+      "opposite_end_errors": 156,
+      "opposite_end_errors_matching_an_annotator": 45
+    },
+    "test_selected_model_descriptive_only": {
+      "posts_by_agreement": {
+        "2": 948,
+        "3": 972
+      },
+      "error_rate_by_agreement": {
+        "2": 0.4409,
+        "3": 0.2325
+      },
+      "errors": 644,
+      "errors_on_2of3_posts": 418,
+      "errors_where_prediction_matches_a_minority_annotator": 282,
+      "opposite_end_errors": 128,
+      "opposite_end_errors_matching_an_annotator": 25
+    },
+    "validation_single_annotator_agreement_with_majority": 0.8371
+  },
+  "part_d_bootstrap_word_vs_word_char": {
+    "comparison": "word+char minus word (validation macro F1)",
+    "resamples": 2000,
+    "mean_diff": 0.0144,
+    "ci95": [
+      0.0006,
+      0.0282
+    ],
+    "share_of_resamples_where_word_char_better": 0.979
+  },
+  "part_d_validation_experiments": {
+    "word 1-2 (standard)  [NB03 candidate]": {
+      "accuracy": 0.645,
+      "macro_f1": 0.6252,
+      "f1_Compliant": 0.697,
+      "f1_Needs Review": 0.4666,
+      "f1_Non-compliant": 0.7121,
+      "recall_Compliant": 0.7769,
+      "recall_Needs Review": 0.4015,
+      "recall_Non-compliant": 0.6965,
+      "n_features": 43685.0,
+      "seconds": 4.2
+    },
+    "word 1-2 (balanced)  [NB03 selected]": {
+      "accuracy": 0.6424,
+      "macro_f1": 0.6343,
+      "f1_Compliant": 0.6827,
+      "f1_Needs Review": 0.5106,
+      "f1_Non-compliant": 0.7096,
+      "recall_Compliant": 0.6897,
+      "recall_Needs Review": 0.5055,
+      "recall_Non-compliant": 0.7066,
+      "n_features": 43685.0,
+      "seconds": 3.2
+    },
+    "char_wb 2-5 (balanced)": {
+      "accuracy": 0.646,
+      "macro_f1": 0.639,
+      "f1_Compliant": 0.68,
+      "f1_Needs Review": 0.51,
+      "f1_Non-compliant": 0.7271,
+      "recall_Compliant": 0.6769,
+      "recall_Needs Review": 0.5109,
+      "recall_Non-compliant": 0.7302,
+      "n_features": 56064.0,
+      "seconds": 12.2
+    },
+    "word 1-2 + char_wb 2-5 (balanced)": {
+      "accuracy": 0.6569,
+      "macro_f1": 0.6487,
+      "f1_Compliant": 0.692,
+      "f1_Needs Review": 0.5191,
+      "f1_Non-compliant": 0.7351,
+      "recall_Compliant": 0.7,
+      "recall_Needs Review": 0.5091,
+      "recall_Non-compliant": 0.7369,
+      "n_features": 99749.0,
+      "seconds": 11.8
+    },
+    "NB03 selected + class weights [1.0, 0.95, 0.85] (tuned on train OOF)": {
+      "accuracy": 0.6445,
+      "macro_f1": 0.6366,
+      "f1_Compliant": 0.688,
+      "f1_Needs Review": 0.5142,
+      "f1_Non-compliant": 0.7074,
+      "recall_Compliant": 0.7167,
+      "recall_Needs Review": 0.5109,
+      "recall_Non-compliant": 0.6728,
+      "n_features": null,
+      "seconds": null
+    }
+  },
+  "part_d_threshold": {
+    "tuned_on": "5-fold out-of-fold train probabilities",
+    "weights_C_NR_NC": [
+      1.0,
+      0.95,
+      0.85
+    ],
+    "train_oof_macro_f1_before": 0.6388,
+    "train_oof_macro_f1_after": 0.6422
+  },
+  "part_d_validation_confidence_bins": {
+    "(0.0, 0.4]": {
+      "posts": 137,
+      "accuracy": 0.3431
+    },
+    "(0.4, 0.5]": {
+      "posts": 518,
+      "accuracy": 0.5019
+    },
+    "(0.5, 0.6]": {
+      "posts": 465,
+      "accuracy": 0.6086
+    },
+    "(0.6, 0.7]": {
+      "posts": 303,
+      "accuracy": 0.736
+    },
+    "(0.7, 0.8]": {
+      "posts": 264,
+      "accuracy": 0.8258
+    },
+    "(0.8, 1.0]": {
+      "posts": 234,
+      "accuracy": 0.8675
+    }
+  },
+  "note": "Experiments used train and validation only. No new model was selected or saved; the test set was used only to reproduce the saved Notebook 03 confusion matrix and for descriptive error analysis."
+}

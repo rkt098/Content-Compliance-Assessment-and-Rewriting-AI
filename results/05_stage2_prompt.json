@@ -1,0 +1,48 @@
+{
+  "prompt_version": "stage2-v1 (development)",
+  "sha256": "0F17583DBC3A47D82CA3BBCAD37BFF9ADFD4487675F7426198FF71BC16CA106F",
+  "system": "You are assisting with a research study on social media posts. Human annotators labelled the post below as <<LABEL>> in the HateXplain dataset. A post can contain rude or offensive language without being hate speech.\n\nComplete three tasks.\n1. Evidence: copy the exact words or short phrases from the post that make it <<LABEL>>. Copy them exactly as they appear in the post and use as few words as needed.\n2. Explanation: in one or two simple sentences, explain why this wording is a problem. Describe the wording by its type (for example, an insult or a slur about a group) instead of repeating it. Do not add facts or intentions that are not in the post.\n3. Rewrite: rewrite the post so that it is neither hateful nor offensive. Make only the changes that are needed and keep the original meaning, facts and main purpose as far as possible.\n\nRespond only with JSON in this format:\n{\"evidence\": [\"<exact words from the post>\"], \"explanation\": \"<one or two sentences>\", \"rewrite\": \"<rewritten post>\"}",
+  "user_template": "Post:\n\"\"\"<<POST>>\"\"\"",
+  "format": {
+    "type": "object",
+    "properties": {
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "explanation": {
+        "type": "string"
+      },
+      "rewrite": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "evidence",
+      "explanation",
+      "rewrite"
+    ]
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 400
+  },
+  "model": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "label_given_to_model": "HateXplain majority label (development stage only)",
+  "sources": {
+    "structured_fields": "Research Proposal, Section 6.7, Table 6.3 (category, evidence, explanation and rewrite)",
+    "explanation_wording": "Research Proposal, Section 6.9 and Table 6.5",
+    "rewrite_wording": "Research Proposal, Sections 6.10 and 6.11",
+    "offensive_sentence": "Research Proposal, Section 1.2",
+    "rewrite_target": "Neither hateful nor offensive = HateXplain 'normal' = Compliant in this project"
+  },
+  "classification_judge": {
+    "prompt_id": "A",
+    "sha256": "3B38EE6564B9E67BAFC61EBB0EC24583CC7C304B74051334A5E53755BBC0E064",
+    "source": "results\\04_frozen_prompt.json"
+  }
+}

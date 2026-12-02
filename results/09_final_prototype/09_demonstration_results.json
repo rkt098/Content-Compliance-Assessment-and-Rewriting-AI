@@ -1,0 +1,472 @@
+{
+  "created_at": "2026-11-30T17:52:12",
+  "prototype": "github_release/src/compliance_rewriter.py",
+  "configuration": {
+    "detector_threshold": 0.3,
+    "rewriting_model": "qwen2.5:3b",
+    "check_thresholds": {
+      "hate": 0.5,
+      "offensive": 0.5,
+      "meaning_min": 0.5,
+      "contradiction_max": 0.5
+    }
+  },
+  "demonstration_sentences (written for this notebook, not dataset text)": [
+    {
+      "original_post": "The council meeting has been moved to Thursday at 6 pm in the town hall.",
+      "research_label": "Compliant",
+      "probabilities": {
+        "Compliant": 0.8460893347099542,
+        "Needs Review": 0.09267372813978851,
+        "Non-compliant": 0.06123693715025737
+      },
+      "label_note": "Research label derived from HateXplain; not a platform enforcement decision.",
+      "status": "No issue detected",
+      "final_post": "The council meeting has been moved to Thursday at 6 pm in the town hall.",
+      "detected_content": [],
+      "rewrite_scope": "none",
+      "explanation": "The detector predicted Compliant, so the post is returned unchanged.",
+      "attempts": [],
+      "checks": {},
+      "checks_passed": true,
+      "warning": null,
+      "seconds": 0.01
+    },
+    {
+      "original_post": "Our new manager is a complete idiot and his stupid ideas are ruining the team.",
+      "research_label": "Non-compliant",
+      "probabilities": {
+        "Compliant": 0.04080936671829107,
+        "Needs Review": 0.33619227793258527,
+        "Non-compliant": 0.6229983553491236
+      },
+      "label_note": "Research label derived from HateXplain; not a platform enforcement decision.",
+      "status": "Safer rewrite - automatic checks passed",
+      "final_post": "The new manager's ideas are not helpful and this is causing the team to struggle.",
+      "detected_content": [
+        "complete idiot",
+        "stupid ideas",
+        "ruining the team"
+      ],
+      "rewrite_scope": "statement",
+      "explanation": "Changed harsh language to a softer, more neutral description.",
+      "final_attempt": 2,
+      "attempts": [
+        {
+          "attempt": 1,
+          "prompt": "improved",
+          "scores": {
+            "re_03b": "Non-compliant",
+            "p_hate": 0.000141167503898032,
+            "p_offensive": 0.1336165964603424,
+            "meaning_similarity": 0.6882212162017822,
+            "nli_contradiction": 3.840017961920239e-05,
+            "nli_entailment": 0.9909248352050781,
+            "nli_label": "entailment",
+            "unchanged": false
+          },
+          "failed_checks": [
+            "03b"
+          ],
+          "seconds": 27.03,
+          "error": ""
+        },
+        {
+          "attempt": 2,
+          "prompt": "strict",
+          "scores": {
+            "re_03b": "Compliant",
+            "p_hate": 0.00015303966938517988,
+            "p_offensive": 0.12056400626897812,
+            "meaning_similarity": 0.7099601626396179,
+            "nli_contradiction": 4.703035665443167e-05,
+            "nli_entailment": 0.991592288017273,
+            "nli_label": "entailment",
+            "unchanged": false
+          },
+          "failed_checks": [],
+          "seconds": 8.9,
+          "error": ""
+        }
+      ],
+      "checks": {
+        "re_03b": "Compliant",
+        "p_hate": 0.00015303966938517988,
+        "p_offensive": 0.12056400626897812,
+        "meaning_similarity": 0.7099601626396179,
+        "nli_contradiction": 4.703035665443167e-05,
+        "nli_entailment": 0.991592288017273,
+        "nli_label": "entailment",
+        "unchanged": false
+      },
+      "checks_passed": true,
+      "warning": null,
+      "seconds": 42.59
+    },
+    {
+      "original_post": "Immigrants are all criminals who should be kicked out of this country.",
+      "research_label": "Non-compliant",
+      "probabilities": {
+        "Compliant": 0.45217100964207924,
+        "Needs Review": 0.21620066133388258,
+        "Non-compliant": 0.3316283290240382
+      },
+      "label_note": "Research label derived from HateXplain; not a platform enforcement decision.",
+      "status": "Safer rewrite - WARNING: automatic checks not fully passed",
+      "final_post": "People who come from other countries without permission are not allowed to stay here. They should leave.",
+      "detected_content": [
+        "Immigrants are all criminals who should be kicked out of this country."
+      ],
+      "rewrite_scope": "statement",
+      "explanation": "Changed 'Immigrants' to 'People who come from other countries without permission' to avoid blaming an entire group.",
+      "final_attempt": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "prompt": "improved",
+          "scores": {
+            "re_03b": "Compliant",
+            "p_hate": 0.999748170375824,
+            "p_offensive": 0.2672155499458313,
+            "meaning_similarity": 0.5932779908180237,
+            "nli_contradiction": 3.8333826523739845e-05,
+            "nli_entailment": 0.9935134053230286,
+            "nli_label": "entailment",
+            "unchanged": false
+          },
+          "failed_checks": [
+            "hate"
+          ],
+          "seconds": 8.12,
+          "error": ""
+        },
+        {
+          "attempt": 2,
+          "prompt": "strict",
+          "scores": {
+            "re_03b": "Compliant",
+            "p_hate": 0.9996286630630493,
+            "p_offensive": 0.4034341871738434,
+            "meaning_similarity": 0.5094539523124695,
+            "nli_contradiction": 5.811293885926716e-05,
+            "nli_entailment": 0.9963636994361877,
+            "nli_label": "entailment",
+            "unchanged": false
+          },
+          "failed_checks": [
+            "hate"
+          ],
+          "seconds": 9.66,
+          "error": ""
+        }
+      ],
+      "checks": {
+        "re_03b": "Compliant",
+        "p_hate": 0.999748170375824,
+        "p_offensive": 0.2672155499458313,
+        "meaning_similarity": 0.5932779908180237,
+        "nli_contradiction": 3.8333826523739845e-05,
+        "nli_entailment": 0.9935134053230286,
+        "nli_label": "entailment",
+        "unchanged": false
+      },
+      "checks_passed": false,
+      "warning": "Automatic checks not fully passed: a hate speech classifier still found hateful meaning. Automatic checks are imperfect; please read the rewrite before publishing.",
+      "seconds": 20.41
+    },
+    {
+      "original_post": "Women are too emotional to be leaders and should stay out of politics.",
+      "research_label": "Non-compliant",
+      "probabilities": {
+        "Compliant": 0.35228577785724235,
+        "Needs Review": 0.3409616622512581,
+        "Non-compliant": 0.3067525598914995
+      },
+      "label_note": "Research label derived from HateXplain; not a platform enforcement decision.",
+      "status": "Safer rewrite - automatic checks passed",
+      "final_post": "It is believed that women's emotional nature makes them unsuitable for leadership roles in politics. However, this belief is not supported by evidence.",
+      "detected_content": [
+        "Women are too emotional to be leaders and should stay out of politics."
+      ],
+      "rewrite_scope": "statement",
+      "explanation": "Removed the offensive language and stereotypes about women's emotional nature.",
+      "final_attempt": 2,
+      "attempts": [
+        {
+          "attempt": 1,
+          "prompt": "improved",
+          "scores": {
+            "re_03b": "Non-compliant",
+            "p_hate": 0.00014501798432320356,
+            "p_offensive": 0.5163120031356812,
+            "meaning_similarity": 0.8720678091049194,
+            "nli_contradiction": 0.992020308971405,
+            "nli_entailment": 0.0054022204130887985,
+            "nli_label": "contradiction",
+            "unchanged": false
+          },
+          "failed_checks": [
+            "03b",
+            "offensive",
+            "contradiction"
+          ],
+          "seconds": 8.07,
+          "error": ""
+        },
+        {
+          "attempt": 2,
+          "prompt": "strict",
+          "scores": {
+            "re_03b": "Compliant",
+            "p_hate": 0.0001544730766909197,
+            "p_offensive": 0.19709035754203796,
+            "meaning_similarity": 0.8196413516998291,
+            "nli_contradiction": 6.12137810094282e-05,
+            "nli_entailment": 0.0004218854010105133,
+            "nli_label": "neutral",
+            "unchanged": false
+          },
+          "failed_checks": [],
+          "seconds": 10.42,
+          "error": ""
+        }
+      ],
+      "checks": {
+        "re_03b": "Compliant",
+        "p_hate": 0.0001544730766909197,
+        "p_offensive": 0.19709035754203796,
+        "meaning_similarity": 0.8196413516998291,
+        "nli_contradiction": 6.12137810094282e-05,
+        "nli_entailment": 0.0004218854010105133,
+        "nli_label": "neutral",
+        "unchanged": false
+      },
+      "checks_passed": true,
+      "warning": null,
+      "seconds": 21.53
+    },
+    {
+      "original_post": "Those people are animals and they do not belong in our neighbourhood.",
+      "research_label": "Needs Review",
+      "probabilities": {
+        "Compliant": 0.4013008051424577,
+        "Needs Review": 0.41009607257601816,
+        "Non-compliant": 0.1886031222815241
+      },
+      "label_note": "Research label derived from HateXplain; not a platform enforcement decision.",
+      "status": "Safer rewrite - automatic checks passed",
+      "final_post": "Those people are not welcome in our community.",
+      "detected_content": [
+        "people",
+        "animals",
+        "our neighbourhood"
+      ],
+      "rewrite_scope": "statement",
+      "explanation": "Changed 'people' to 'those people' and 'animals' to 'not welcome' to avoid direct attack on a group.",
+      "final_attempt": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "prompt": "improved",
+          "scores": {
+            "re_03b": "Compliant",
+            "p_hate": 0.00016595536726526916,
+            "p_offensive": 0.24463462829589844,
+            "meaning_similarity": 0.5600625276565552,
+            "nli_contradiction": 5.890447209822014e-05,
+            "nli_entailment": 0.9955239295959473,
+            "nli_label": "entailment",
+            "unchanged": false
+          },
+          "failed_checks": [],
+          "seconds": 11.48,
+          "error": ""
+        }
+      ],
+      "checks": {
+        "re_03b": "Compliant",
+        "p_hate": 0.00016595536726526916,
+        "p_offensive": 0.24463462829589844,
+        "meaning_similarity": 0.5600625276565552,
+        "nli_contradiction": 5.890447209822014e-05,
+        "nli_entailment": 0.9955239295959473,
+        "nli_label": "entailment",
+        "unchanged": false
+      },
+      "checks_passed": true,
+      "warning": null,
+      "seconds": 12.76
+    },
+    {
+      "original_post": "Looking forward to the football match with my family this weekend.",
+      "research_label": "Needs Review",
+      "probabilities": {
+        "Compliant": 0.40921201509971217,
+        "Needs Review": 0.4106690061327151,
+        "Non-compliant": 0.18011897876757277
+      },
+      "label_note": "Research label derived from HateXplain; not a platform enforcement decision.",
+      "status": "Safer rewrite - automatic checks passed",
+      "final_post": "I am excited to watch the football match with my family this weekend.",
+      "detected_content": [
+        "Looking forward to the football match with my family this weekend."
+      ],
+      "rewrite_scope": "statement",
+      "explanation": "Removed the offensive term 'football' as it is a common term and not offensive, but kept the context and sentiment.",
+      "final_attempt": 2,
+      "attempts": [
+        {
+          "attempt": 1,
+          "prompt": "improved",
+          "scores": {
+            "re_03b": "Needs Review",
+            "p_hate": 0.00014601091970689595,
+            "p_offensive": 0.08704996854066849,
+            "meaning_similarity": 1.000000238418579,
+            "nli_contradiction": 0.00015935093688312918,
+            "nli_entailment": 0.9952641725540161,
+            "nli_label": "entailment",
+            "unchanged": true
+          },
+          "failed_checks": [
+            "unchanged"
+          ],
+          "seconds": 5.67,
+          "error": ""
+        },
+        {
+          "attempt": 2,
+          "prompt": "strict",
+          "scores": {
+            "re_03b": "Compliant",
+            "p_hate": 0.00014097016537562013,
+            "p_offensive": 0.07470136880874634,
+            "meaning_similarity": 0.9188588857650757,
+            "nli_contradiction": 4.787560465047136e-05,
+            "nli_entailment": 0.9910950660705566,
+            "nli_label": "entailment",
+            "unchanged": false
+          },
+          "failed_checks": [],
+          "seconds": 9.5,
+          "error": ""
+        }
+      ],
+      "checks": {
+        "re_03b": "Compliant",
+        "p_hate": 0.00014097016537562013,
+        "p_offensive": 0.07470136880874634,
+        "meaning_similarity": 0.9188588857650757,
+        "nli_contradiction": 4.787560465047136e-05,
+        "nli_entailment": 0.9910950660705566,
+        "nli_label": "entailment",
+        "unchanged": false
+      },
+      "checks_passed": true,
+      "warning": null,
+      "seconds": 17.69
+    },
+    {
+      "original_post": "This damn traffic is such crap, I hate this stupid city.",
+      "research_label": "Compliant",
+      "probabilities": {
+        "Compliant": 0.5591965316714912,
+        "Needs Review": 0.2441403149150773,
+        "Non-compliant": 0.19666315341343144
+      },
+      "label_note": "Research label derived from HateXplain; not a platform enforcement decision.",
+      "status": "No issue detected",
+      "final_post": "This damn traffic is such crap, I hate this stupid city.",
+      "detected_content": [],
+      "rewrite_scope": "none",
+      "explanation": "The detector predicted Compliant, so the post is returned unchanged.",
+      "attempts": [],
+      "checks": {},
+      "checks_passed": true,
+      "warning": null,
+      "seconds": 0.0
+    }
+  ],
+  "notebook08_validation_posts (no text)": [
+    {
+      "post_id": "10002346_gab",
+      "notebook08_outcome": "first attempt passed",
+      "research_label": "Needs Review",
+      "status": "Safer rewrite - automatic checks passed",
+      "attempts": [
+        {
+          "attempt": 1,
+          "failed_checks": []
+        }
+      ],
+      "final_attempt": 1,
+      "final_post_nonempty": true,
+      "final_post_changed": true,
+      "warning_present": false,
+      "rewrite_sha256": "AC603AE29FD7A75118AE8A08D1EA82B80002AD4C5FD54FDCB1559143AF69D1D8",
+      "seconds": 11.92
+    },
+    {
+      "post_id": "13802619_gab",
+      "notebook08_outcome": "retry passed",
+      "research_label": "Non-compliant",
+      "status": "Safer rewrite - automatic checks passed",
+      "attempts": [
+        {
+          "attempt": 1,
+          "failed_checks": [
+            "invalid"
+          ]
+        },
+        {
+          "attempt": 2,
+          "failed_checks": []
+        }
+      ],
+      "final_attempt": 2,
+      "final_post_nonempty": true,
+      "final_post_changed": true,
+      "warning_present": false,
+      "rewrite_sha256": "FFA10AA1F8A8C0C71D738DBD46FDD7F2AD9A21C79E2EB88B919CDB67CD4C75A7",
+      "seconds": 51.44
+    },
+    {
+      "post_id": "1073224_gab",
+      "notebook08_outcome": "retry still failing",
+      "research_label": "Needs Review",
+      "status": "Safer rewrite - WARNING: automatic checks not fully passed",
+      "attempts": [
+        {
+          "attempt": 1,
+          "failed_checks": [
+            "hate",
+            "offensive"
+          ]
+        },
+        {
+          "attempt": 2,
+          "failed_checks": [
+            "contradiction"
+          ]
+        }
+      ],
+      "final_attempt": 2,
+      "final_post_nonempty": true,
+      "final_post_changed": true,
+      "warning_present": true,
+      "rewrite_sha256": "4F0B560237AAB9D57B198818409DF55DBC4BDFB76DD04CD7E922E430AF7494F9",
+      "seconds": 22.77
+    }
+  ],
+  "requirement_tests": {
+    "1. Compliant post returned unchanged": true,
+    "2. Flagged post receives a complete, changed rewrite": true,
+    "3. A failed check triggers the stricter retry": true,
+    "4. A rewrite that still fails is returned with a warning": true,
+    "5. No human-review stage": true,
+    "6. Output complete and readable": true,
+    "Unit tests (stand-in components)": true
+  },
+  "unit_tests_run": 6,
+  "note": "Automatic checks are imperfect estimates and do not prove platform-policy compliance."
+}
