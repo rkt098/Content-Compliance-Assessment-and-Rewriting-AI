@@ -64,7 +64,9 @@ class LockedFileTests(unittest.TestCase):
         self.assertEqual(detector.predict("The council meeting has been moved to Thursday at 6 pm in the town hall.")[0], cr.C)
         self.assertEqual(detector.predict("Our new manager is a complete idiot and his stupid ideas are ruining the team.")[0], cr.NC)
 
-    def test_download_script_uses_exact_proposal_url(self):
+    def test_download_script_uses_official_repository_raw_url(self):
+        """The download script uses the raw dataset.json URL of the official HateXplain GitHub repository identified in
+        the Research Proposal."""
         spec = importlib.util.spec_from_file_location("dl", ROOT / "scripts" / "download_hatexplain.py")
         dl = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(dl)

@@ -31,7 +31,7 @@ keeps the original meaning, facts and purpose as far as possible. The research q
 
 ## Dataset and Official Split
 
-- **Source (exactly as specified in the Research Proposal):**
+- **Source:** The dataset was obtained from the official HateXplain GitHub repository identified in the Research Proposal. The raw dataset file was downloaded from the repository's raw file URL.
   <https://raw.githubusercontent.com/hate-alert/HateXplain/refs/heads/master/Data/dataset.json>
 - **Official split:** <https://raw.githubusercontent.com/hate-alert/HateXplain/refs/heads/master/Data/post_id_divisions.json>
   (8:1:1, used unchanged).
@@ -340,6 +340,7 @@ The prefixes of the Notebook 03 figures (`01_` to `04_`) are figure numbers with
 - The categories are HateXplain research labels, not platform policies; the project has no platform rule set
   (Notebook 05c, Section 2).
 - The test split had already been used for the baseline results before the integrated pipeline was evaluated on it.
+- A post-hoc near-duplicate audit identified seven text groups spanning different dataset splits after lowercasing and removing punctuation and placeholder tokens. Three groups included test posts. No exact text duplicates crossed splits. At most two test predictions may have been affected, corresponding to approximately 0.1 percentage points of test accuracy. This indicates a small potential near-duplicate leakage limitation.
 - The rewriting model is small (3 billion parameters, 4-bit) because only a 4 GB AMD GPU and a CPU were available.
   Some rewrites keep an exclusionary message in milder words or add counter-claims; the improved rewrite preserved
   less meaning and added more unsupported content than V2.

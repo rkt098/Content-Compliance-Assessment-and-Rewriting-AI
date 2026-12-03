@@ -1,6 +1,6 @@
 """Download the HateXplain files used in this project from the official source and verify them.
 
-Dataset source as specified in the Research Proposal:
+The dataset was obtained from the official HateXplain GitHub repository identified in the Research Proposal. The raw dataset file was downloaded from the repository's raw file URL.
     https://raw.githubusercontent.com/hate-alert/HateXplain/refs/heads/master/Data/dataset.json
 Official split file from the same repository (https://github.com/hate-alert/HateXplain, MIT License):
     https://raw.githubusercontent.com/hate-alert/HateXplain/refs/heads/master/Data/post_id_divisions.json
